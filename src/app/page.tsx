@@ -138,7 +138,7 @@ export default async function HomePage() {
       <HeroSlider />
 
       {/* Introduction */}
-      <section className="border-b border-forest/[0.06] bg-white py-20 md:py-28">
+      <section className="border-b border-forest/[0.06] bg-bone py-20 md:py-28">
         <div className="wrap grid items-center gap-12 lg:grid-cols-[1fr_1.02fr] lg:gap-20">
           <Reveal>
             <p className="eyebrow text-sage">About A.S. Engineering Works</p>
