@@ -64,18 +64,18 @@ export default async function ProductsPage({
         image="/images/pages-hero/Gemini_Generated_Image_l7ffr3l7ffr3l7ff.webp"
       />
 
-      <section className="border-b border-forest/[0.06] bg-white py-5 lg:sticky lg:top-[88px] lg:z-30 lg:bg-white/95 lg:backdrop-blur-md">
+      <section className="border-b border-forest/[0.06] bg-white py-2.5 sm:py-3 lg:sticky lg:top-[88px] lg:z-30 lg:bg-white/95 lg:backdrop-blur-md">
         <div className="wrap">
-          <div className="flex flex-wrap items-center gap-2">
+          <div className="flex flex-wrap items-center gap-1.5">
             <Link
               href="/products"
-              className={`rounded-full border px-4 py-2 text-[13.5px] font-medium transition ${activeCategory === "all"
+              className={`rounded-full border px-3.5 py-1 text-[12.5px] font-medium transition ${activeCategory === "all"
                 ? "border-forest bg-forest text-white"
                 : "border-forest/12 bg-white text-forest/70 hover:border-forest/35 hover:text-forest"
                 }`}
             >
               All machines
-              <span className="ml-1.5 font-mono text-[11px] opacity-70 tabular">
+              <span className="ml-1 font-mono text-[10.5px] opacity-70 tabular">
                 {allProducts.length}
               </span>
             </Link>
@@ -83,13 +83,13 @@ export default async function ProductsPage({
               <Link
                 key={item.slug}
                 href={`/products?category=${item.slug}`}
-                className={`rounded-full border px-4 py-2 text-[13.5px] font-medium transition ${activeCategory === item.slug
+                className={`rounded-full border px-3.5 py-1 text-[12.5px] font-medium transition ${activeCategory === item.slug
                   ? "border-forest bg-forest text-white"
                   : "border-forest/12 bg-white text-forest/70 hover:border-forest/35 hover:text-forest"
                   }`}
               >
                 {item.name}
-                <span className="ml-1.5 font-mono text-[11px] opacity-70 tabular">
+                <span className="ml-1 font-mono text-[10.5px] opacity-70 tabular">
                   {counts[item.slug] ?? 0}
                 </span>
               </Link>
@@ -97,7 +97,7 @@ export default async function ProductsPage({
             {isFiltered && (
               <Link
                 href="/products"
-                className="ml-1 inline-flex items-center gap-1 px-2 py-2 text-[13.5px] font-medium text-sage underline-offset-4 transition hover:text-forest hover:underline"
+                className="ml-1 inline-flex items-center gap-1 px-2 py-1 text-[12.5px] font-medium text-sage underline-offset-4 transition hover:text-forest hover:underline"
               >
                 Clear filters
               </Link>
@@ -107,17 +107,17 @@ export default async function ProductsPage({
           <form
             action="/products"
             method="get"
-            className="mt-4 grid gap-2.5 rounded-xl border border-forest/[0.08] bg-bone p-2 sm:grid-cols-[1fr_auto_auto]"
+            className="mt-2.5 grid gap-2 rounded-xl border border-forest/[0.08] bg-bone p-1.5 sm:grid-cols-[1fr_auto_auto]"
           >
             <input type="hidden" name="category" value={activeCategory} />
             <div className="relative">
-              <IconSearch className="pointer-events-none absolute top-1/2 left-3.5 h-4 w-4 -translate-y-1/2 text-sage" />
+              <IconSearch className="pointer-events-none absolute top-1/2 left-3 h-3.5 w-3.5 -translate-y-1/2 text-sage" />
               <input
                 type="search"
                 name="q"
                 defaultValue={q}
                 placeholder="Search extruder, dryer, soya, pasta…"
-                className="field border-0 bg-white pl-10 text-[14.5px]"
+                className="field border-0 bg-white py-2 pl-9 text-[13.5px]"
                 aria-label="Search machines"
               />
             </div>
@@ -125,7 +125,7 @@ export default async function ProductsPage({
               name="sort"
               defaultValue={sort}
               aria-label="Sort products"
-              className="field border-0 bg-white text-[14.5px] sm:w-[200px]"
+              className="field border-0 bg-white py-2 text-[13.5px] sm:w-[185px]"
             >
               {sortOptions.map((option) => (
                 <option key={option.value} value={option.value}>
@@ -133,7 +133,7 @@ export default async function ProductsPage({
                 </option>
               ))}
             </select>
-            <button type="submit" className="btn btn-dark rounded-lg px-6 py-2.5 text-[14px]">
+            <button type="submit" className="btn btn-dark rounded-lg px-5 py-2 text-[13.5px]">
               Search
             </button>
           </form>
