@@ -46,6 +46,21 @@ function logError(scope: string, error: unknown) {
   console.error(`[data:${scope}]`, error instanceof Error ? error.message : error);
 }
 
+function correctStoredProductSpelling(item: Product): Product {
+  switch (item.slug) {
+    case "automatic-kurkure-machine":
+      return { ...item, description: item.description.replace(/\bkurkurey\b/gi, "Kurkure") };
+    case "pola-puff-cutter-machine":
+      return {
+        ...item,
+        shortDescription: item.shortDescription.replace("Bingo Mad Angle style", "Bingo! Mad Angles-style"),
+        description: item.description.replace("Bingo Mad Angle Cutter", "Bingo! Mad Angles cutters"),
+      };
+    default:
+      return item;
+  }
+}
+
 export async function getCategories(): Promise<Category[]> {
   try {
     const rows = await db
@@ -71,7 +86,7 @@ export async function getProducts(query: ProductQuery = {}): Promise<Product[]> 
     const result = await db.select().from(productsTable).orderBy(
       asc(productsTable.sortOrder),
     );
-    rows = result.length > 0 ? result : fallbackProducts;
+    rows = result.length > 0 ? result.map(correctStoredProductSpelling) : fallbackProducts;
   } catch (error) {
     logError("products", error);
     rows = fallbackProducts;
@@ -120,7 +135,7 @@ export async function getProductBySlug(slug: string): Promise<Product | null> {
       .from(productsTable)
       .where(eq(productsTable.slug, slug))
       .limit(1);
-    if (row) return row;
+    if (row) return correctStoredProductSpelling(row);
   } catch (error) {
     logError("product", error);
   }

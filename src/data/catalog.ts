@@ -363,7 +363,7 @@ const listedProducts: CatalogProduct[] = [
     shortDescription:
       "Automatic kurkure machine producing the distinct home-made texture at 80 kg/hr.",
     description:
-      "Developed with perseverance and creativity, our fully Automatic Kurkure Machine manufactures the most popular snack of the youth — the kurkurey snack. These machines are designed to match world standards. This process machine is unique because every piece is varied in length and diameter, giving a home-made effect, and the texture of the product is very distinct.",
+      "Developed with perseverance and creativity, our fully Automatic Kurkure Machine manufactures the most popular snack of the youth — the Kurkure snack. These machines are designed to match world standards. This process machine is unique because every piece is varied in length and diameter, giving a home-made effect, and the texture of the product is very distinct.",
     specifications: [
       { label: "Main motor", value: "15 HP" },
       { label: "Gear head motor", value: "5 HP" },
@@ -577,9 +577,9 @@ const listedProducts: CatalogProduct[] = [
     power: "2 HP DC drive",
     image: "/images/pasta.jpg",
     shortDescription:
-      "Bingo Mad Angle style cutter with unbreakable cutter assembly and complete SS body.",
+      "Bingo! Mad Angles-style cutter with unbreakable cutter assembly and complete SS body.",
     description:
-      "We offer an excellent quality range of Bingo Mad Angle Cutter, manufactured from high grade quality raw materials. These cutters can be customised as per customer specifications and are widely known for durability and quality. This machine is used for making of mad angle type products.",
+      "We offer an excellent quality range of Bingo! Mad Angles cutters, manufactured from high grade quality raw materials. These cutters can be customised as per customer specifications and are widely known for durability and quality. This machine is used for making of mad angle type products.",
     specifications: [
       { label: "Machine type", value: "Automatic / semi-automatic" },
       { label: "Capacity", value: "100 kg" },
