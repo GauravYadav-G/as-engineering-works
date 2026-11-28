@@ -191,10 +191,12 @@ export default async function HomePage() {
             <div className="col-span-2 overflow-hidden rounded-2xl bg-sand">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/images/owner/founder-portrait.webp"
+                src="/images/owner/leader-akhtar-portrait.webp"
                 alt="Founder Mr. Akhtar Ali Khan, Managing Director of A.S. Engineering Works"
                 loading="lazy"
-                className="aspect-[16/10] w-full object-cover object-[center_20%]"
+                width={1024}
+                height={952}
+                className="aspect-[16/10] w-full object-cover object-[center_15%]"
               />
             </div>
             <div className="overflow-hidden rounded-xl bg-sand">

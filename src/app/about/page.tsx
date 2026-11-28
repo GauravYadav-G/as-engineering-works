@@ -21,7 +21,7 @@ export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
   title: "About A.S. Engineering Works — Food Machinery Manufacturer Since 1984",
   description:
-    "Established in 1984 in Noida, A.S. Engineering Works manufactures and exports food extrusion machines, food processing plants and industrial dryers under the leadership of Akhtar Ali Khan.",
+    "Established in 1984 in Noida, A.S. Engineering Works manufactures and exports food extrusion machines, food processing plants and industrial dryers under the leadership of Founder & Director Mr. Akhtar Ali and CEO Mr. Imran Ali.",
 };
 
 export default async function AboutPage() {
