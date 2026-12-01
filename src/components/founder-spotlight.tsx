@@ -122,78 +122,83 @@ export function FounderSpotlight() {
           </div>
         </Reveal>
 
-        {/* Right column: Staggered dual-leader cards matching layout structure in website theme */}
-        <div className="grid items-start gap-8 sm:grid-cols-2 sm:gap-6 lg:gap-8">
-          {leaders.map((leader, idx) => (
-            <Reveal
-              key={leader.name}
-              delay={idx * 110}
-              className="flex flex-col items-center"
-            >
-              {leader.staggered && (
-                <QuoteMark className="my-5 hidden h-20 w-24 rotate-180 text-moss sm:my-7 sm:block" />
-              )}
-
-              <article className="w-full max-w-[360px] transition-transform duration-300 hover:-translate-y-1 sm:max-w-none">
-                {/* Portrait with soft rounded top & curved white sweep divider */}
-                <div className="relative overflow-hidden rounded-t-2xl bg-sand shadow-[0_8px_28px_-12px_rgba(17,20,22,0.14)]">
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img
-                    src={leader.image}
-                    alt={leader.alt}
-                    loading="lazy"
-                    width={leader.width}
-                    height={leader.height}
-                    className="aspect-square w-full object-cover object-[center_12%]"
-                  />
-
-                  {/* Curved white cutout + matching crisp 1px hairline border */}
-                  <svg
-                    aria-hidden="true"
-                    viewBox="0 0 400 100"
-                    preserveAspectRatio="none"
-                    className="pointer-events-none absolute inset-x-0 bottom-0 h-20 w-full sm:h-24"
-                  >
-                    {/* White fill masking the bottom-right curve of portrait */}
-                    <path
-                      d="M0,90 L88,90 C228,90 338,56 400,2 L400,100 L0,100 Z"
-                      fill="#ffffff"
-                    />
-                    {/* Crisp 1px curved border connecting seamlessly to card sides */}
-                    <path
-                      d="M0.5,100 L0.5,96 L88,96 C230,96 340,62 399.5,8 L399.5,100"
-                      fill="none"
-                      stroke="#111416"
-                      strokeOpacity="0.16"
-                      strokeWidth="1"
-                      vectorEffect="non-scaling-stroke"
-                    />
-                  </svg>
-                </div>
-
-                {/* Card quote & identity body */}
-                <div className="rounded-b-2xl border-x border-b border-forest/[0.16] bg-white px-6 pt-1 pb-6 shadow-2xs sm:px-7 sm:pb-7">
-                  <QuoteMark className="h-5 w-6 text-moss" />
-                  <blockquote className="mt-3 text-[14.5px] leading-[1.7] text-forest/85 sm:text-[15px]">
-                    {leader.quote}
-                  </blockquote>
-                  <div className="mt-4 h-[2px] w-11 rounded-full bg-moss" />
-                  <h3 className="mt-3 text-[14.5px] font-semibold tracking-[0.02em] text-forest uppercase">
-                    {leader.name}
-                  </h3>
-                  <p className="mt-0.5 text-[12.5px] font-medium text-moss">
-                    {leader.role}
-                  </p>
-                </div>
-              </article>
-
-              {!leader.staggered && (
-                <QuoteMark className="mt-8 hidden h-20 w-24 text-moss sm:mt-10 sm:block" />
-              )}
-            </Reveal>
-          ))}
-        </div>
+        <LeadershipCards />
       </div>
     </section>
+  );
+}
+
+export function LeadershipCards() {
+  return (
+    <div className="grid items-start gap-8 sm:grid-cols-2 sm:gap-6 lg:gap-8">
+      {leaders.map((leader, idx) => (
+        <Reveal
+          key={leader.name}
+          delay={idx * 110}
+          className="flex flex-col items-center"
+        >
+          {leader.staggered && (
+            <QuoteMark className="my-5 hidden h-20 w-24 rotate-180 text-moss sm:my-7 sm:block" />
+          )}
+
+          <article className="w-full max-w-[360px] transition-transform duration-300 hover:-translate-y-1 sm:max-w-none">
+            {/* Portrait with soft rounded top & curved white sweep divider */}
+            <div className="relative overflow-hidden rounded-t-2xl bg-sand shadow-[0_8px_28px_-12px_rgba(17,20,22,0.14)]">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src={leader.image}
+                alt={leader.alt}
+                loading="lazy"
+                width={leader.width}
+                height={leader.height}
+                className="aspect-square w-full object-cover object-[center_12%]"
+              />
+
+              {/* Curved white cutout + matching crisp 1px hairline border */}
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 400 100"
+                preserveAspectRatio="none"
+                className="pointer-events-none absolute inset-x-0 bottom-0 h-20 w-full sm:h-24"
+              >
+                {/* White fill masking the bottom-right curve of portrait */}
+                <path
+                  d="M0,90 L88,90 C228,90 338,56 400,2 L400,100 L0,100 Z"
+                  fill="#ffffff"
+                />
+                {/* Crisp 1px curved border connecting seamlessly to card sides */}
+                <path
+                  d="M0.5,100 L0.5,96 L88,96 C230,96 340,62 399.5,8 L399.5,100"
+                  fill="none"
+                  stroke="#111416"
+                  strokeOpacity="0.16"
+                  strokeWidth="1"
+                  vectorEffect="non-scaling-stroke"
+                />
+              </svg>
+            </div>
+
+            {/* Card quote & identity body */}
+            <div className="rounded-b-2xl border-x border-b border-forest/[0.16] bg-white px-6 pt-1 pb-6 shadow-2xs sm:px-7 sm:pb-7">
+              <QuoteMark className="h-5 w-6 text-moss" />
+              <blockquote className="mt-3 text-[14.5px] leading-[1.7] text-forest/85 sm:text-[15px]">
+                {leader.quote}
+              </blockquote>
+              <div className="mt-4 h-[2px] w-11 rounded-full bg-moss" />
+              <h3 className="mt-3 text-[14.5px] font-semibold tracking-[0.02em] text-forest uppercase">
+                {leader.name}
+              </h3>
+              <p className="mt-0.5 text-[12.5px] font-medium text-moss">
+                {leader.role}
+              </p>
+            </div>
+          </article>
+
+          {!leader.staggered && (
+            <QuoteMark className="mt-8 hidden h-20 w-24 text-moss sm:mt-10 sm:block" />
+          )}
+        </Reveal>
+      ))}
+    </div>
   );
 }

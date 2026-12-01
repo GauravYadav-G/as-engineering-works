@@ -1,5 +1,7 @@
 import { asc, desc, eq } from "drizzle-orm";
 
+import { getLabelledProductImage } from "@/data/labelled-product-images";
+import { pdfCatalogProducts } from "@/data/pdf-catalog-products";
 import { db } from "@/db";
 import {
   categories as categoriesTable,
@@ -74,6 +76,11 @@ export async function getCategories(): Promise<Category[]> {
   return fallbackCategories;
 }
 
+function withLabelledProductImage(product: Product): Product {
+  const image = getLabelledProductImage(product.image);
+  return image === product.image ? product : { ...product, image };
+}
+
 export type ProductQuery = {
   category?: string;
   q?: string;
@@ -87,6 +94,15 @@ export async function getProducts(query: ProductQuery = {}): Promise<Product[]> 
       asc(productsTable.sortOrder),
     );
     rows = result.length > 0 ? result.map(correctStoredProductSpelling) : fallbackProducts;
+    if (result.length > 0) {
+      const storedSlugs = new Set(result.map(({ slug }) => slug));
+      const lastId = result.reduce((max, item) => Math.max(max, item.id), 0);
+      rows.push(...pdfCatalogProducts.filter(({ slug }) => !storedSlugs.has(slug)).map((item, index) => ({
+        ...item,
+        id: lastId + index + 1,
+        createdAt: EPOCH,
+      })));
+    }
   } catch (error) {
     logError("products", error);
     rows = fallbackProducts;
@@ -125,7 +141,7 @@ export async function getProducts(query: ProductQuery = {}): Promise<Product[]> 
       });
   }
 
-  return sorted;
+  return sorted.map(withLabelledProductImage);
 }
 
 export async function getProductBySlug(slug: string): Promise<Product | null> {
@@ -135,11 +151,12 @@ export async function getProductBySlug(slug: string): Promise<Product | null> {
       .from(productsTable)
       .where(eq(productsTable.slug, slug))
       .limit(1);
-    if (row) return correctStoredProductSpelling(row);
+    if (row) return withLabelledProductImage(correctStoredProductSpelling(row));
   } catch (error) {
     logError("product", error);
   }
-  return fallbackProducts.find((item) => item.slug === slug) ?? null;
+  const product = fallbackProducts.find((item) => item.slug === slug);
+  return product ? withLabelledProductImage(product) : null;
 }
 
 export async function getFeaturedProducts(limit = 6): Promise<Product[]> {

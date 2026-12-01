@@ -238,7 +238,7 @@ export const solutions: Solution[] = [
     shortName: "Complete Lines",
     eyebrow: "Integrated processing solution",
     image: solutionImages["complete-snack-lines"],
-    imageIsIllustrative: true,
+    imageIsIllustrative: false,
     tagline: "Build the equipment train around the product.",
     intro:
       "For businesses planning more than one machine, A.S. Engineering Works can configure compatible processing equipment from its own catalogue: extrusion, roasting or drying, flavouring and conveying. We start with your target product, output, utility supply and floor plan.",

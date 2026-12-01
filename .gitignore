@@ -13,6 +13,9 @@
 # production
 /build
 
+# Original facility footage kept locally. The website uses /public/videos/facility.
+/public/facility videos/
+
 # misc
 .DS_Store
 *.pem

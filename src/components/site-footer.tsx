@@ -128,6 +128,10 @@ export function SiteFooter({ categories }: { categories: FooterCategory[] }) {
         <div className="wrap flex flex-col items-start justify-between gap-3 py-6 text-[12.5px] text-white/45 sm:flex-row sm:items-center">
           <p className="leading-relaxed">
             © {new Date().getFullYear()} {site.name}. All rights reserved.
+            {" · "}
+            <a href="/timeline-photo-sources.txt" className="underline underline-offset-4 transition hover:text-white">
+              Image sources
+            </a>
           </p>
           <p className="leading-relaxed">
             Designed and developed by{" "}

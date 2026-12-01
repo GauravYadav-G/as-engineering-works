@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 
+import { FacilityProductGallery } from "@/components/facility-product-gallery";
 import { PageHero } from "@/components/page-hero";
 import { SectionHeading } from "@/components/section-heading";
 import { IconArrowUpRight, IconCheck } from "@/components/icons";
@@ -26,6 +27,16 @@ export default function InfrastructurePage() {
         breadcrumb={[{ label: "Facility" }]}
         image="/images/pages-hero/Gemini_Generated_Image_t2rw6dt2rw6dt2rw.webp"
       />
+
+      <section aria-label="Product gallery" className="bg-bone py-16 md:py-24">
+        <div className="wrap">
+          <SectionHeading
+            eyebrow="Product gallery"
+            title="Snacks made on our machines."
+          />
+          <FacilityProductGallery />
+        </div>
+      </section>
 
       <section className="bg-bone py-20 md:py-28">
         <div className="wrap grid gap-14 lg:grid-cols-2 lg:gap-16">

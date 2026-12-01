@@ -1,4 +1,5 @@
 import { categoryImages, productImages } from "./media";
+import { pdfCatalogProducts } from "./pdf-catalog-products";
 import { additionalListings } from "./catalog-additions";
 import { sourceFeatures, verifiedOverrides } from "./catalog-corrections";
 
@@ -1300,6 +1301,7 @@ const listedProducts: CatalogProduct[] = [
 export const products: CatalogProduct[] = [
   ...listedProducts,
   ...additionalListings.map(product),
+  ...pdfCatalogProducts.map(product),
 ];
 
 export const testimonials: CatalogTestimonial[] = [

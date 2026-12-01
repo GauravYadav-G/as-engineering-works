@@ -1,0 +1,31 @@
+import type { CatalogProduct } from "./catalog";
+
+export const pdfCatalogProducts: CatalogProduct[] = [
+  ["pregel-starch-extruder", "Pregel Starch Extruder", "snack-extruders", "Extruder for pregelatinised starch production."],
+  ["supari-dust-processing-extruder", "Supari Dust Processing Extruder", "snack-extruders", "Extruder for processing supari dust."],
+  ["pet-food-extruder", "Pet Food Extruder", "snack-extruders", "Extruder for shaping pet food."],
+  ["fryums-extruder", "Fryums Extruder", "snack-extruders", "Extruder for shaping fryums before cooking."],
+  ["z-type-conveyor", "Z-Type Conveyor", "conveyors", "Conveyor for transferring product between different heights."],
+  ["straight-conveyor", "Straight Conveyor", "conveyors", "Straight belt conveyor for moving product between processing stations."],
+  ["cooling-conveyor", "Cooling Conveyor", "conveyors", "Conveyor with fans for cooling product during transfer."],
+  ["u-type-batch-mixer", "U-Type Batch Mixer", "snack-plants", "U-shaped mixer for blending ingredients in batches."],
+  ["vertical-mixer", "Vertical Mixer", "snack-plants", "Vertical mixing machine for meal and ingredient preparation."],
+  ["ribbon-blender", "Ribbon Blender", "snack-plants", "Ribbon blender for mixing meal and dry ingredients."],
+].map(([slug, name, categorySlug, shortDescription], index) => ({
+  slug,
+  name,
+  categorySlug,
+  shortDescription,
+  description: shortDescription,
+  image: `/images/products/${slug}.webp`,
+  sortOrder: 46 + index,
+  price: null,
+  unit: "Piece",
+  moq: "On request",
+  capacity: null,
+  power: null,
+  specifications: [],
+  features: [],
+  badges: [],
+  featured: false,
+}));

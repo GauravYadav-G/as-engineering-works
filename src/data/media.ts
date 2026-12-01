@@ -1,3 +1,5 @@
+import { pdfCatalogProducts } from "./pdf-catalog-products";
+
 /*
  * Image sources used by the site
  * - `generated`: AI-generated machine imagery (and detail crops of it). These
@@ -163,6 +165,9 @@ export function productImageCaption(slug: string) {
 }
 
 export function productImageNote(slug: string) {
+  if (pdfCatalogProducts.some((item) => item.slug === slug)) {
+    return "Official photograph from the A.S. Engineering Works product catalog.";
+  }
   return "Official photograph from the A.S. Engineering Works product listing. Ask us for video of the machine in operation.";
 }
 

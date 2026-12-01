@@ -3,72 +3,83 @@ import Link from "next/link";
 import { Reveal } from "@/components/reveal";
 import { IconArrowUpRight } from "@/components/icons";
 
-const stages = [
+const stages: ReadonlyArray<{
+  number: string;
+  name: string;
+  note: string;
+  image: string;
+  alt: string;
+  href: string;
+  focalPoint?: string;
+}> = [
   {
     number: "01",
     name: "Processing",
     note: "Food processing plants and machines for complete snack production.",
-    image: "/images/stages/processing.jpg",
-    alt: "A.S. Engineering Works industrial food processing line in Noida",
+    image: "/images/stages/processing-machine.svg",
+    alt: "Illustration based on the A.S. Engineering Works snack processing line",
     href: "/solutions",
+    focalPoint: "25% center",
   },
   {
     number: "02",
     name: "Extrusion",
     note: "Snack, soya and pasta extruders with interchangeable dies.",
-    image: "/images/stages/extrusion.jpg",
-    alt: "A.S. Engineering Works heavy-duty snack food extruder machine",
+    image: "/images/stages/extrusion-machine.svg",
+    alt: "Illustration based on the A.S. Engineering Works cheese ball extruder",
     href: "/products?category=snack-extruders",
   },
   {
     number: "03",
     name: "Frying",
     note: "Continuous frying systems for crispy snack production.",
-    image: "/images/stages/frying.jpg",
-    alt: "Commercial snack fryer with golden chips in hot bubbling oil",
+    image: "/images/stages/frying-machine.svg",
+    alt: "Process illustration of a continuous snack fryer with golden snacks in the oil",
     href: "/solutions",
   },
   {
     number: "04",
     name: "Seasoning",
     note: "Masala mixing machines and continuous flavour coating drums.",
-    image: "/images/machines/seasoning-spray.jpg",
-    alt: "Representative image of flavour spray inside a coating drum",
+    image: "/images/stages/seasoning-machine.svg",
+    alt: "Illustration based on the A.S. Engineering Works flavour coating machine",
     href: "/products?category=seasoning-systems",
   },
   {
     number: "05",
     name: "Conveying",
     note: "Inclined belt conveyors and screw conveyors for product transfer.",
-    image: "/images/stages/conveying.jpg",
-    alt: "A.S. Engineering Works stainless steel cleated conveyor belt system",
+    image: "/images/stages/conveying-machine.svg",
+    alt: "Illustration based on the A.S. Engineering Works inclined cleated belt conveyor",
     href: "/products?category=conveyors",
+    focalPoint: "71% center",
   },
   {
     number: "06",
     name: "Drying",
     note: "Tray, static and continuous dryers for controlled drying.",
-    image: "/images/machines/tray-dryer.jpg",
-    alt: "A.S. Engineering Works continuous snack roaster and industrial drying plant",
+    image: "/images/stages/drying-machine.svg",
+    alt: "Illustration based on the A.S. Engineering Works continuous dryer",
     href: "/products?category=dryers-roasters",
   },
   {
     number: "07",
     name: "Weighing",
     note: "Multihead combination weighing equipment for precision portioning and filling.",
-    image: "/images/stages/weighing.jpg",
-    alt: "Multihead combination weigher of a VFFS packaging system",
+    image: "/images/stages/weighing-machine.svg",
+    alt: "Process illustration of a multihead combination weigher portioning snacks",
     href: "/solutions",
   },
   {
     number: "08",
     name: "Packaging",
     note: "Vertical form fill seal equipment for continuous pouch packing.",
-    image: "/images/stages/packaging.jpg",
-    alt: "VFFS pouch packaging machine",
+    image: "/images/stages/packaging-machine.svg",
+    alt: "Process illustration of a vertical form-fill-seal machine and pouch discharge conveyor",
     href: "/solutions",
+    focalPoint: "22% center",
   },
-] as const;
+];
 
 export function ProcessRail() {
   return (
@@ -108,6 +119,7 @@ export function ProcessRail() {
                     alt={stage.alt}
                     loading="lazy"
                     decoding="async"
+                    style={{ objectPosition: stage.focalPoint }}
                     className="absolute inset-0 h-full w-full object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-[1.05]"
                   />
                   <div

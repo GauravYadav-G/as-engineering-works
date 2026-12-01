@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { FacilityProductGallery } from "@/components/facility-product-gallery";
 
+import { FacilityVideoGallery } from "@/components/facility-video-gallery";
+import { FacilityProductGallery } from "@/components/facility-product-gallery";
+import { LeadershipCards } from "@/components/founder-spotlight";
 import { HeroSlider } from "@/components/hero-slider";
 import { InquiryForm } from "@/components/inquiry-form";
 import { ProcessRail } from "@/components/process-rail";
@@ -37,6 +39,7 @@ const lineHighlights = [
     description:
       "High-yield Textured Soya Protein (TSP) extruders and complete plants for soya bari, chunks, and chaap with high output and precision drying.",
     image: "/images/pages-hero/Gemini_Generated_Image_l7ffr3l7ffr3l7ff.webp",
+    labelTransform: "matrix(0.016 -0.0048 0 0.027 365 211)",
     alt: "A.S. Engineering Works commercial soya chunk and nugget extruder plant in Noida",
     href: "/solutions/soya-nuggets",
     details: ["TSP extrusion", "2.5–3 ton/day", "Bari & chunks"],
@@ -47,6 +50,7 @@ const lineHighlights = [
     description:
       "Continuous rotary die friction extruders giving authentic irregular crunchy curls, with continuous roasting, frying and automated flavouring.",
     image: "/images/pages-hero/Gemini_Generated_Image_m1jeo3m1jeo3m1je.webp",
+    labelTransform: "matrix(0.020 -0.0061 0 0.027 292 239)",
     alt: "A.S. Engineering Works continuous kurkure making machine and line",
     href: "/solutions/kurkure-corn-sticks",
     details: ["Kurkure extruders", "80–100 kg/hr", "Continuous seasoning"],
@@ -57,6 +61,7 @@ const lineHighlights = [
     description:
       "High-speed snack extruders paired with roasting and flavour coating for cheese balls, round puffs, rings, twists, and kachri.",
     image: "/images/pages-hero/Gemini_Generated_Image_t2rw6dt2rw6dt2rw.webp",
+    labelTransform: "matrix(0.020 -0.0048 0 0.026 280 229)",
     alt: "A.S. Engineering Works industrial corn puff and snacks extruder machine",
     href: "/solutions/corn-puffs",
     details: ["Puff extruders", "100–250 kg/hr", "Cheese balls & rings"],
@@ -67,6 +72,7 @@ const lineHighlights = [
     description:
       "Commercial vacuum mixing and extrusion plants producing smooth, bubble-free macaroni, penne, spirals, and vermicelli with brass dies.",
     image: "/images/pages-hero/Gemini_Generated_Image_nhg6psnhg6psnhg6.webp",
+    labelTransform: "matrix(0.017 -0.0074 0 0.027 304 258)",
     alt: "A.S. Engineering Works industrial vacuum pasta and macaroni extruder plant",
     href: "/solutions/pasta-macaroni",
     details: ["Vacuum extrusion", "Bronze & brass dies", "Multi-tier drying"],
@@ -81,8 +87,9 @@ const equipmentSections = [
     points: ["Masala mixing", "Slurry kettles", "Flavour coating"],
     href: "/products?category=seasoning-systems",
     cta: "Seasoning equipment",
-    image: "/images/machines/seasoning-drum.jpg",
-    alt: "Representative image of a flavour coating drum seasoning corn snacks",
+    image: "/images/machines/home-seasoning-equipment.webp",
+    labelTransform: "matrix(0.065 -0.006 0.001 0.080 271 187)",
+    alt: "Illustration of the A.S. Engineering Works flavour coating system with its feed hopper and coating drum",
   },
   {
     kicker: "Roasting & drying",
@@ -91,8 +98,9 @@ const equipmentSections = [
     points: ["Rotary roasters", "Tray dryers", "Static drying"],
     href: "/products?category=dryers-roasters",
     cta: "Thermal equipment",
-    image: "/images/machines/dryer-roaster.jpg",
-    alt: "A.S. Engineering Works continuous rotary snack roaster and industrial dryer line",
+    image: "/images/machines/home-thermal-equipment.webp",
+    labelTransform: "matrix(0.077 0.0005 0 0.080 311 175.5)",
+    alt: "Illustration of the A.S. Engineering Works automatic snack roaster with a stainless steel drum and control panel",
   },
   {
     kicker: "Product handling",
@@ -101,8 +109,9 @@ const equipmentSections = [
     points: ["Inclined belt conveyors", "Screw conveyors"],
     href: "/products?category=conveyors",
     cta: "Handling equipment",
-    image: "/images/machines/belt-conveyor.jpg",
-    alt: "Representative image of an inclined belt conveyor carrying snacks",
+    image: "/images/machines/home-handling-equipment.webp",
+    labelTransform: "matrix(0.055 -0.009 0 0.085 483 339.5)",
+    alt: "Illustration of the A.S. Engineering Works inclined belt conveyor with stainless steel cleats",
   },
 ];
 
@@ -188,41 +197,28 @@ export default async function HomePage() {
             </div>
           </Reveal>
 
-          <Reveal delay={120} className="grid grid-cols-2 gap-3.5">
-            <div className="col-span-2 overflow-hidden rounded-2xl bg-sand">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src="/images/owner/leader-akhtar-portrait.webp"
-                alt="Founder Mr. Akhtar Ali Khan, Managing Director of A.S. Engineering Works"
-                loading="lazy"
-                width={1024}
-                height={952}
-                className="aspect-[16/10] w-full object-cover object-[center_15%]"
-              />
-            </div>
-            <div className="overflow-hidden rounded-xl bg-sand">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src="/images/real/akhtar-ali-khan-workshop.jpg"
-                alt="Founder Mr. Akhtar Ali Khan at the A.S. Engineering Works workshop in Noida"
-                loading="lazy"
-                className="aspect-[4/3] w-full object-cover object-[center_20%]"
-              />
-            </div>
-            <div className="overflow-hidden rounded-xl bg-sand">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src="/images/owner/founder-award.webp"
-                alt="Founder Mr. Akhtar Ali Khan with the All India Saifi Welfare Association Excellence Award"
-                loading="lazy"
-                className="aspect-[4/3] w-full object-cover object-center"
-              />
-            </div>
-          </Reveal>
+          <div>
+            <LeadershipCards />
+            <Link href="/about#leaders" className="btn btn-outline mt-5 text-sm">
+              Meet our leadership <IconArrowRight className="h-4 w-4" />
+            </Link>
+          </div>
         </div>
       </section>
 
       <ProcessRail />
+
+      <section className="bg-[#101813] py-16 md:py-24">
+        <div className="wrap">
+          <SectionHeading
+            eyebrow="Facility videos"
+            title="See our machines in operation."
+            description="Watch production footage from the Noida facility, from close-ups of batch handling to a walkthrough of the line."
+            tone="dark"
+          />
+          <FacilityVideoGallery />
+        </div>
+      </section>
 
       <section aria-label="Facility product gallery" className="bg-white py-16 md:py-24">
         <div className="wrap">
@@ -251,8 +247,8 @@ export default async function HomePage() {
                 >
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
-                    src={solution.image}
-                    alt={solution.name}
+                    src={solution.slug === "soya-nuggets" ? "/images/soya-chunks-photo.webp" : solution.image}
+                    alt={solution.slug === "soya-nuggets" ? "Close-up of dry soya chunks" : solution.name}
                     loading="lazy"
                     className="aspect-[4/4.4] w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]"
                   />
@@ -291,13 +287,16 @@ export default async function HomePage() {
                   className="group flex h-full flex-col overflow-hidden rounded-xl border border-forest/[0.07] bg-white transition-all duration-300 hover:-translate-y-0.5 hover:border-forest/[0.16] hover:shadow-[0_24px_48px_-28px_rgba(17,20,22,0.16)]"
                 >
                   <div className="aspect-[3/2] overflow-hidden bg-sand">
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img
-                      src={line.image}
-                      alt={line.alt}
-                      loading="lazy"
-                      className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
-                    />
+                    <svg
+                      viewBox="0 0 550 306.75"
+                      preserveAspectRatio="xMidYMid slice"
+                      role="img"
+                      aria-label={line.alt}
+                      className="h-full w-full transition-transform duration-700 ease-out group-hover:scale-[1.03]"
+                    >
+                      <image href={line.image} width="550" height="306.75" />
+                      <use href="/images/machines/manufacturer-label.svg#decal" transform={line.labelTransform} />
+                    </svg>
                   </div>
                   <div className="flex flex-1 flex-col p-6">
                     <span className="font-mono text-[12px] font-medium tracking-[0.14em] text-sage">{line.number}</span>
@@ -362,13 +361,19 @@ export default async function HomePage() {
                   className={`relative min-h-[260px] bg-sand sm:min-h-[340px] ${index % 2 === 1 ? "lg:order-1" : ""
                     }`}
                 >
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img
-                    src={section.image}
-                    alt={section.alt}
-                    loading="lazy"
-                    className="absolute inset-0 h-full w-full object-cover"
-                  />
+                  <svg
+                    viewBox="0 0 720 480"
+                    preserveAspectRatio="xMidYMid slice"
+                    role="img"
+                    aria-label={section.alt}
+                    className="absolute inset-0 h-full w-full"
+                  >
+                    <image href={section.image} width="720" height="480" />
+                    <use
+                      href="/images/machines/manufacturer-label.svg#decal"
+                      transform={section.labelTransform}
+                    />
+                  </svg>
                 </div>
               </div>
             </Reveal>
