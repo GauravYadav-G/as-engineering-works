@@ -97,7 +97,7 @@ export function HeroSlider() {
       ref={regionRef}
       aria-label="Featured processing solutions"
       aria-roledescription="carousel"
-      className="relative isolate w-full aspect-[1839/855] overflow-hidden bg-[#0c0f11] text-white lg:max-h-[74.4svh]"
+      className="relative isolate w-full aspect-[1839/855] overflow-hidden bg-[#0c0f11] text-white lg:max-h-[max(42vw,80svh)]"
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
       onFocus={() => setPaused(true)}
@@ -140,7 +140,7 @@ export function HeroSlider() {
               height={item.height}
               fetchPriority={index === 0 ? "high" : "auto"}
               style={useGreenHeroTheme ? { filter: "url(#hero-green-duotone)" } : undefined}
-              className="h-full w-full object-fill"
+              className="h-full w-full object-cover object-bottom"
             />
           </Link>
         ) : null,
