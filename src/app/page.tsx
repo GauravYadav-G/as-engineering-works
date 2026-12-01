@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { FacilityProductGallery } from "@/components/facility-product-gallery";
 
 import { HeroSlider } from "@/components/hero-slider";
 import { InquiryForm } from "@/components/inquiry-form";
@@ -222,6 +223,13 @@ export default async function HomePage() {
       </section>
 
       <ProcessRail />
+
+      <section aria-label="Facility product gallery" className="bg-white py-16 md:py-24">
+        <div className="wrap">
+          <SectionHeading eyebrow="Product gallery" title="Snack samples from our facility" />
+          <FacilityProductGallery featured />
+        </div>
+      </section>
 
       {/* Solutions by finished product */}
       <section id="solutions" className="border-t border-forest/[0.06] bg-bone py-20 md:py-28">
