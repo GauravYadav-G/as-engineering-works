@@ -7,63 +7,44 @@ import { IconChevronLeft, IconChevronRight } from "@/components/icons";
 
 const slides = [
   {
-    tab: "Soya chunks plant",
-    eyebrow: "Textured Soya Protein · 2.5–3 Ton/Day Plants",
-    title: "Soya Chunk & Nugget Plants",
-    description:
-      "Complete commercial plants and heavy-duty twin-screw extruders for textured soya chunks, bari, soya chaap, and protein nuggets. High-torque barrels, precision cutter heads, and controlled drying systems.",
-    image: "/images/hero_slider/soya.webp",
-    alt: "A.S. Engineering Works commercial soya chunks and nugget processing plant extruder",
-    href: "/solutions/soya-nuggets",
-    cta: "Soya chunk plants",
-  },
-  {
-    tab: "Kurkure extruder",
-    eyebrow: "Corn & Rice Meal Extrusion · 80–100 kg/hr",
-    title: "Continuous Kurkure Extruders",
-    description:
-      "Heavy-duty rotary die friction extruders producing authentic irregular, crunchy curled kurkure collets. Matched with continuous roasting, frying and automated slurry flavouring systems.",
-    image: "/images/hero_slider/kurkure.webp",
-    alt: "A.S. Engineering Works continuous kurkure and corn stick extruder machine",
-    href: "/solutions/kurkure-corn-sticks",
-    cta: "Kurkure extruders",
-  },
-  {
-    tab: "Puff extruder",
-    eyebrow: "Corn Puffs, Rings & Cheese Balls · 100–250 kg/hr",
-    title: "Snacks & Corn Puff Extruders",
-    description:
-      "High-yield food extruders with interchangeable precision dies for spherical cheese balls, tubular corn puffs, rings, twists, and kachri. Built for high expansion ratios and continuous output.",
-    image: "/images/hero_slider/puff.webp",
-    alt: "A.S. Engineering Works commercial snacks and corn puff extruder machine",
+    title: "Puff Snack Extrusion System",
+    image: "/images/hero_slider/as1.webp",
+    width: 1839,
+    height: 855,
     href: "/solutions/corn-puffs",
-    cta: "Puff extruders",
   },
   {
-    tab: "Pasta plant",
-    eyebrow: "Macaroni, Pasta & Vermicelli · Vacuum Extrusion",
-    title: "Vacuum Pasta Extrusion Plants",
-    description:
-      "Heavy-duty vacuum mixing and extrusion plants producing smooth, bubble-free macaroni, penne, spirals, and vermicelli with precision brass dies and multi-tier static drying systems.",
-    image: "/images/hero_slider/pasta.webp",
-    alt: "A.S. Engineering Works industrial vacuum pasta and macaroni extruder plant",
-    href: "/solutions/pasta-macaroni",
-    cta: "Pasta plants",
+    title: "Soya Badi, Nuggets and Chunks Extruder",
+    image: "/images/hero_slider/as2.webp",
+    width: 1816,
+    height: 866,
+    href: "/solutions/soya-nuggets",
   },
   {
-    tab: "Macaroni plant",
-    eyebrow: "Commercial Macaroni Extrusion · Continuous Plant",
-    title: "Commercial Macaroni Plants",
-    description:
-      "Heavy-duty commercial macaroni extrusion plants producing smooth, uniform macaroni with stainless steel preconditioning, high-pressure extrusion barrels, and continuous drying.",
-    image: "/images/hero_slider/macaroni.webp",
-    alt: "A.S. Engineering Works commercial macaroni making extruder plant",
+    title: "Rotary Head Kurkure Extruder",
+    image: "/images/hero_slider/as3.webp",
+    width: 1839,
+    height: 855,
+    href: "/solutions/kurkure-corn-sticks",
+  },
+  {
+    title: "Pasta Extruder",
+    image: "/images/hero_slider/as4.webp",
+    width: 1817,
+    height: 866,
     href: "/solutions/pasta-macaroni",
-    cta: "Macaroni plants",
+  },
+  {
+    title: "Pregel Starch Extruder",
+    image: "/images/hero_slider/as5.webp",
+    width: 1839,
+    height: 855,
+    href: "/products/pregel-starch-extruder",
   },
 ] as const;
 
 const DURATION = 7500;
+const useGreenHeroTheme = false;
 
 export function HeroSlider() {
   const [active, setActive] = useState(0);
@@ -116,7 +97,7 @@ export function HeroSlider() {
       ref={regionRef}
       aria-label="Featured processing solutions"
       aria-roledescription="carousel"
-      className="relative isolate overflow-hidden bg-[#0c0f11] text-white w-full aspect-[47/22] max-h-[75vh] lg:max-h-[87.5vh]"
+      className="relative isolate overflow-hidden bg-[#0c0f11] text-white w-full aspect-[1839/855]"
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
       onFocus={() => setPaused(true)}
@@ -126,6 +107,20 @@ export function HeroSlider() {
       onTouchStart={handleTouchStart}
       onTouchEnd={handleTouchEnd}
     >
+      {useGreenHeroTheme && (
+        <svg aria-hidden="true" width="0" height="0" className="absolute">
+          <defs>
+            <filter id="hero-green-duotone" colorInterpolationFilters="sRGB">
+              <feColorMatrix type="saturate" values="0" />
+              <feComponentTransfer>
+                <feFuncR type="table" tableValues="0.015 0.045 0.10 0.69 1" />
+                <feFuncG type="table" tableValues="0.095 0.24 0.48 0.86 1" />
+                <feFuncB type="table" tableValues="0.065 0.16 0.31 0.75 1" />
+              </feComponentTransfer>
+            </filter>
+          </defs>
+        </svg>
+      )}
       {slides.map((item, index) =>
         seen.includes(index) ? (
           <Link
@@ -133,27 +128,30 @@ export function HeroSlider() {
             href={item.href}
             aria-label={item.title}
             tabIndex={index === active ? 0 : -1}
-            className={`absolute inset-0 block h-full w-full transition-opacity ease-out duration-[900ms] ${
+            className={`absolute inset-0 block h-full w-full ${
               index === active ? "opacity-100 z-10 pointer-events-auto" : "opacity-0 pointer-events-none"
             }`}
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={item.image}
-              alt={item.alt}
+              alt={item.title}
+              width={item.width}
+              height={item.height}
               fetchPriority={index === 0 ? "high" : "auto"}
-              className="h-full w-full object-cover object-top"
+              style={useGreenHeroTheme ? { filter: "url(#hero-green-duotone)" } : undefined}
+              className="h-full w-full object-fill"
             />
           </Link>
         ) : null,
       )}
 
-      {/* Floating translucent arrow buttons on sides */}
+      {/* Transparent slide controls */}
       <button
         type="button"
         onClick={prev}
         aria-label="Previous slide"
-        className="hidden sm:grid absolute left-6 lg:left-8 top-1/2 -translate-y-1/2 z-20 sm:h-12 sm:w-12 place-items-center rounded-full border border-white/25 bg-black/35 text-white backdrop-blur-md transition-all duration-200 hover:scale-105 hover:bg-black/60 hover:border-white/50 active:scale-95 shadow-[0_4px_16px_rgba(0,0,0,0.35)]"
+        className="hidden sm:grid absolute left-6 lg:left-8 top-1/2 -translate-y-1/2 z-20 sm:h-12 sm:w-12 place-items-center rounded-full bg-transparent text-white drop-shadow-[0_1px_3px_rgba(0,0,0,0.9)] focus-visible:outline-2 focus-visible:outline-white"
       >
         <IconChevronLeft className="h-5 w-5 sm:h-6 sm:w-6" />
       </button>
@@ -162,7 +160,7 @@ export function HeroSlider() {
         type="button"
         onClick={next}
         aria-label="Next slide"
-        className="hidden sm:grid absolute right-6 lg:right-8 top-1/2 -translate-y-1/2 z-20 sm:h-12 sm:w-12 place-items-center rounded-full border border-white/25 bg-black/35 text-white backdrop-blur-md transition-all duration-200 hover:scale-105 hover:bg-black/60 hover:border-white/50 active:scale-95 shadow-[0_4px_16px_rgba(0,0,0,0.35)]"
+        className="hidden sm:grid absolute right-6 lg:right-8 top-1/2 -translate-y-1/2 z-20 sm:h-12 sm:w-12 place-items-center rounded-full bg-transparent text-white drop-shadow-[0_1px_3px_rgba(0,0,0,0.9)] focus-visible:outline-2 focus-visible:outline-white"
       >
         <IconChevronRight className="h-5 w-5 sm:h-6 sm:w-6" />
       </button>
