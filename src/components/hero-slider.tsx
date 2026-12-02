@@ -97,7 +97,7 @@ export function HeroSlider() {
       ref={regionRef}
       aria-label="Featured processing solutions"
       aria-roledescription="carousel"
-      className="relative isolate w-full aspect-[1839/855] overflow-hidden bg-[#0c0f11] text-white lg:max-h-[max(42vw,80svh)]"
+      className="relative isolate w-full aspect-[1839/855] overflow-hidden bg-[#0c0f11] text-white lg:max-h-[clamp(42vw,80svh,45vw)] lg:[@media(max-aspect-ratio:5/3)]:max-h-[42.9vw]"
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
       onFocus={() => setPaused(true)}
