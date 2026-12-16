@@ -130,7 +130,7 @@ export function SiteHeader({ categories }: { categories: NavCategory[] }) {
               A.S. Engineering Works
             </span>
             <span className="mt-1.5 hidden font-mono text-[10px] font-medium tracking-[0.14em] text-sage uppercase sm:inline sm:text-[11px]">
-              Est. 1984 · Noida
+              Est. 1987 · Noida
             </span>
           </span>
         </Link>

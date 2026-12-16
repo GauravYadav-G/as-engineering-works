@@ -22,7 +22,7 @@ import {
   testimonials as seedTestimonials,
 } from "@/data/catalog";
 
-const EPOCH = new Date("1984-01-01T00:00:00.000Z");
+const EPOCH = new Date("1987-01-01T00:00:00.000Z");
 
 export const fallbackCategories: Category[] = seedCategories.map((category, index) => ({
   id: index + 1,

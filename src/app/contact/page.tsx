@@ -102,7 +102,7 @@ export default async function ContactPage() {
                 <span>GST · 09AHNPK3689D1ZX</span>
                 <span>IEC · 0504026763</span>
                 <span>Proprietorship</span>
-                <span>Est. 1984</span>
+                <span>Est. 1987</span>
               </div>
             </div>
           </div>

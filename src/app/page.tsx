@@ -153,7 +153,7 @@ export default async function HomePage() {
           <Reveal>
             <p className="eyebrow text-sage">About A.S. Engineering Works</p>
             <h2 className="display mt-4 max-w-[560px] text-[clamp(2.2rem,3.8vw,3.3rem)] text-forest">
-              Built in Noida for food manufacturers since 1984.
+              Built in Noida for food manufacturers since 1987.
             </h2>
             <p className="mt-6 max-w-[540px] text-[16.5px] leading-[1.85] text-sage">
               For over four decades, we have manufactured and exported snack extruders, kurkure
@@ -177,7 +177,7 @@ export default async function HomePage() {
 
             <div className="mt-12 grid max-w-[540px] grid-cols-3 border-t border-forest/[0.08] pt-7">
               <div>
-                <p className="display tabular text-[30px] text-forest sm:text-[34px]">42+</p>
+                <p className="display tabular text-[30px] text-forest sm:text-[34px]">40+</p>
                 <p className="mt-1.5 font-mono text-[11px] tracking-[0.08em] text-sage uppercase">
                   Years of legacy
                 </p>
@@ -391,7 +391,7 @@ export default async function HomePage() {
                 suffix: "+",
                 animate: true,
                 label: "Years of legacy",
-                note: "Manufacturing in Noida since 1984",
+                note: "Manufacturing in Noida since 1987",
               },
               {
                 value: 50000,

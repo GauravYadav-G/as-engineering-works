@@ -12,8 +12,8 @@ const leadershipHighlights = [
   {
     icon: IconStar,
     iconColor: "text-moss",
-    title: "42+ Years Legacy",
-    detail: "Founded firm in 1984 in Noida",
+    title: "40+ Years Legacy",
+    detail: "Founded firm in 1987 in Noida",
   },
   {
     icon: IconShield,

@@ -31,14 +31,14 @@ interface Milestone {
 
 const milestones: Milestone[] = [
   {
-    id: "m-1984",
-    year: "1984",
+    id: "m-1987",
+    year: "1987",
     period: "Founding Era",
     badge: "Inception & First Workshop",
     title: "Workshop founded in Sector 8, Noida",
     subtitle: "Pioneering indigenous mechanical snack extruders",
     description:
-      "A.S. Engineering Works commenced operations in 1984 as an indigenous machinery workshop in Sector 8, Noida under the leadership of Mr. Akhtar Ali Khan. Focusing on precision engineering and robust fabrication, the workshop produced foundational food extrusion dies and mechanical snack extruders to serve North India's emerging food manufacturers.",
+      "A.S. Engineering Works commenced operations in 1987 as an indigenous machinery workshop in Sector 8, Noida under the leadership of Mr. Akhtar Ali Khan. Focusing on precision engineering and robust fabrication, the workshop produced foundational food extrusion dies and mechanical snack extruders to serve North India's emerging food manufacturers.",
     highlights: [
       "Founded by Mr. Akhtar Ali Khan with hands-on machinery fabrication",
       "Manufactured single-screw food extruders and mechanical processing equipment",
@@ -46,7 +46,7 @@ const milestones: Milestone[] = [
     ],
     tags: [
       { label: "A-69, Sector 8, Noida", icon: "pin" },
-      { label: "Founded 1984", icon: "factory" },
+      { label: "Founded 1987", icon: "factory" },
       { label: "Snack Extruders", icon: "extrusion" },
     ],
     statNote: "Established in Noida",
@@ -138,19 +138,19 @@ const milestones: Milestone[] = [
   {
     id: "m-today",
     year: "2026+",
-    period: "42+ Years Legacy",
+    period: "40+ Years Legacy",
     badge: "Industry Landmark Scale",
-    title: "42+ years of legacy · 50,000+ machines delivered",
+    title: "40+ years of legacy · 50,000+ machines delivered",
     subtitle: "Over 2,000 food processing plants commissioned worldwide",
     description:
-      "Reaching over four decades of engineering resilience. With 50,000+ machines delivered and 2,000+ commercial processing lines commissioned across India, Sri Lanka, and international markets, A.S. Engineering Works combines 42+ years of foundational workshop experience with modern high-yield extrusion and seasoning technologies.",
+      "Reaching over four decades of engineering resilience. With 50,000+ machines delivered and 2,000+ commercial processing lines commissioned across India, Sri Lanka, and international markets, A.S. Engineering Works combines 40+ years of foundational workshop experience with modern high-yield extrusion and seasoning technologies.",
     highlights: [
-      "42+ years of continuous food machinery manufacturing since 1984",
+      "40+ years of continuous food machinery manufacturing since 1987",
       "50,000+ food processing and extrusion machines built and delivered",
       "2,000+ complete commercial production plants and processing lines commissioned",
     ],
     tags: [
-      { label: "42+ Years of Legacy", icon: "shield" },
+      { label: "40+ Years of Legacy", icon: "shield" },
       { label: "50,000+ Machines Delivered", icon: "factory" },
       { label: "2,000+ Plants Commissioned", icon: "globe" },
     ],
@@ -200,12 +200,12 @@ export function CompanyJourney() {
         <Reveal>
           <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
             <div className="max-w-2xl">
-              <span className="eyebrow text-brasslight">Company Journey · 1984 to 2026+</span>
+              <span className="eyebrow text-brasslight">Company Journey · 1987 to 2026+</span>
               <h2
                 id="journey-title"
                 className="display mt-3.5 text-[clamp(2.1rem,4vw,3.25rem)] text-white"
               >
-                42+ years of engineering legacy.
+                40+ years of engineering legacy.
               </h2>
               <p className="mt-4 text-[16px] leading-[1.8] text-white/70 sm:text-[17.5px]">
                 From a single mechanical workshop in Sector 8, Noida to over 50,000 machines and
@@ -371,14 +371,14 @@ export function CompanyJourney() {
           })}
         </div>
 
-        {/* 42+ Years Bottom Scale Banner */}
+        {/* 40+ Years Bottom Scale Banner */}
         <Reveal delay={120} className="mt-16">
           <div className="rounded-2xl border border-brasslight/30 bg-gradient-to-r from-[#14181c] via-[#1b2126] to-[#14181c] p-8 lg:p-12">
             <div className="grid gap-8 lg:grid-cols-12 lg:items-center">
               <div className="lg:col-span-5">
                 <span className="eyebrow text-brasslight">Four Decades of Track Record</span>
                 <h3 className="display mt-2 text-[26px] font-bold text-white sm:text-[32px]">
-                  Built for durability. Backed by 42+ years.
+                  Built for durability. Backed by 40+ years.
                 </h3>
                 <p className="mt-3 text-[15px] leading-[1.8] text-white/70">
                   Whether configuring a single snack extruder or planning a full commercial factory,
@@ -399,7 +399,7 @@ export function CompanyJourney() {
                   </p>
                   <p className="mt-1 text-[15px] font-semibold text-white">Years of legacy</p>
                   <p className="mt-1.5 font-mono text-[11.5px] text-white/50 uppercase">
-                    Continuous Noida manufacturing since 1984
+                    Continuous Noida manufacturing since 1987
                   </p>
                 </div>
 

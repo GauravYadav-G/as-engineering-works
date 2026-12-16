@@ -86,7 +86,7 @@ export default async function SolutionDetailPage({
                 <p className="mt-1 font-mono text-[11px] text-sage uppercase">Machines</p>
               </div>
               <div>
-                <p className="display tabular text-[28px] text-forest sm:text-[32px]">1984</p>
+                <p className="display tabular text-[28px] text-forest sm:text-[32px]">1987</p>
                 <p className="mt-1 font-mono text-[11px] text-sage uppercase">Est.</p>
               </div>
             </div>

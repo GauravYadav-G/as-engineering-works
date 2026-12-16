@@ -19,9 +19,9 @@ import { site } from "@/lib/site";
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
-  title: "About A.S. Engineering Works — Food Machinery Manufacturer Since 1984",
+  title: "About A.S. Engineering Works — Food Machinery Manufacturer Since 1987",
   description:
-    "Established in 1984 in Noida, A.S. Engineering Works manufactures and exports food extrusion machines, food processing plants and industrial dryers under the leadership of Founder & Director Mr. Akhtar Ali and CEO Mr. Imran Ali.",
+    "Established in 1987 in Noida, A.S. Engineering Works manufactures and exports food extrusion machines, food processing plants and industrial dryers under the leadership of Founder & Director Mr. Akhtar Ali and CEO Mr. Imran Ali.",
 };
 
 export default async function AboutPage() {
@@ -31,7 +31,7 @@ export default async function AboutPage() {
   return (
     <>
       <PageHero
-        eyebrow="About us · Since 1984"
+        eyebrow="About us · Since 1987"
         title={
           <>
             Built in Noida.
@@ -39,7 +39,7 @@ export default async function AboutPage() {
             Running in snack factories <span className="text-brasslight">worldwide.</span>
           </>
         }
-        description="A.S. Engineering Works commenced operations in 1984 as a manufacturer and exporter of a comprehensive range of food extrusion machines, under the guidance of Mr. Akhtar Ali Khan."
+        description="A.S. Engineering Works commenced operations in 1987 as a manufacturer and exporter of a comprehensive range of food extrusion machines, under the guidance of Mr. Akhtar Ali Khan."
         breadcrumb={[{ label: "About" }]}
         image="/images/pages-hero/Gemini_Generated_Image_sarb00sarb00sarb.webp"
       />
@@ -54,7 +54,7 @@ export default async function AboutPage() {
             <div className="prose-machine mt-6 space-y-4">
               <p>
                 We, <strong className="font-medium text-forest">A.S. Engineering Works</strong>,
-                commenced our operations in <strong className="font-medium text-forest">1984</strong>{" "}
+                commenced our operations in <strong className="font-medium text-forest">1987</strong>{" "}
                 as the manufacturer and exporter of a comprehensive range of food extrusion machines.
                 Our product portfolio comprises food processing machines, extruder machines and
                 industrial dryers. Our products are extensively patronised by players in the food
@@ -93,7 +93,7 @@ export default async function AboutPage() {
 
             <div className="mt-10 grid max-w-[540px] grid-cols-3 border-t border-forest/[0.08] pt-7">
               <div>
-                <p className="display tabular text-[30px] font-semibold text-forest sm:text-[34px]">42+</p>
+                <p className="display tabular text-[30px] font-semibold text-forest sm:text-[34px]">40+</p>
                 <p className="mt-1.5 font-mono text-[11px] tracking-[0.08em] text-sage uppercase">
                   Years of legacy
                 </p>
@@ -126,7 +126,7 @@ export default async function AboutPage() {
               </div>
               <div className="mt-2.5 flex items-center justify-between text-[11.5px] font-mono text-sage">
                 <span>Founder Mr. Akhtar Ali Khan at Noida HQ</span>
-                <span className="text-moss font-medium">Est. 1984</span>
+                <span className="text-moss font-medium">Est. 1987</span>
               </div>
             </div>
             <div className="rounded-2xl border border-forest/[0.07] bg-white p-7 shadow-2xs">
@@ -142,7 +142,7 @@ export default async function AboutPage() {
       {/* Founder Leadership & Visual Archive Spotlight */}
       <FounderSpotlight />
 
-      {/* 42+ Years Company Journey & Milestone Flowchart Diagram */}
+      {/* 40+ Years Company Journey & Milestone Flowchart Diagram */}
       <CompanyJourney />
 
       <section className="border-y border-forest/[0.06] bg-white py-20 md:py-24">

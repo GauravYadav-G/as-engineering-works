@@ -10,7 +10,7 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Infrastructure & Manufacturing Facilities",
   description:
-    "Manufacturing facility, research and development and quality testing at A.S. Engineering Works, Noida — manufacturer of food processing machines since 1984.",
+    "Manufacturing facility, research and development and quality testing at A.S. Engineering Works, Noida — manufacturer of food processing machines since 1987.",
 };
 
 export default function InfrastructurePage() {

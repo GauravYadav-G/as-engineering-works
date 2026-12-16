@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     "Noida food machinery exporter",
   ],
   openGraph: {
-    title: "A.S. Engineering Works — Food Processing Machinery since 1984",
+    title: "A.S. Engineering Works — Food Processing Machinery since 1987",
     description: site.description,
     url: site.url,
     siteName: site.name,

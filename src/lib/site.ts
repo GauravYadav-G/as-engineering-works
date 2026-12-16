@@ -1,10 +1,10 @@
 export const site = {
   name: "A.S. Engineering Works",
   shortName: "A.S. Engineering",
-  tagline: "Food processing machinery, manufactured in Noida since 1984.",
-  established: 1984,
+  tagline: "Food processing machinery, manufactured in Noida since 1987.",
+  established: 1987,
   description:
-    "A.S. Engineering Works, Noida — manufacturer and exporter of food processing machines since 1984: snack extruders, kurkure machines, pasta and vermicelli machines, soya nugget plants, industrial dryers, roasters, flavouring systems and conveyors.",
+    "A.S. Engineering Works, Noida — manufacturer and exporter of food processing machines since 1987: snack extruders, kurkure machines, pasta and vermicelli machines, soya nugget plants, industrial dryers, roasters, flavouring systems and conveyors.",
   url: "https://www.asenggworks.com",
   contact: {
     person: "Akhtar Ali Khan",
@@ -28,7 +28,7 @@ export const site = {
     mapUrl: "https://maps.google.com?q=28.59221000,77.32750000",
   },
   facts: [
-    { label: "Established", value: "1984 (42+ Years of Legacy)" },
+    { label: "Established", value: "1987 (40+ Years of Legacy)" },
     { label: "Machines delivered", value: "50,000+ Units" },
     { label: "Projects completed", value: "2,000+ Plants & Lines" },
     { label: "Nature of business", value: "Manufacturer & Exporter" },

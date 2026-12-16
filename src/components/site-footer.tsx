@@ -23,7 +23,7 @@ export function SiteFooter({ categories }: { categories: FooterCategory[] }) {
                 A.S. Engineering Works
               </strong>
               <small className="mt-1.5 block font-mono text-[10.5px] font-medium tracking-[0.14em] text-white/55 uppercase sm:text-[11.5px]">
-                Est. 1984 · Noida, India
+                Est. 1987 · Noida, India
               </small>
             </span>
           </Link>
