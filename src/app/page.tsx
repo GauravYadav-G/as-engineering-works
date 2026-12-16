@@ -183,13 +183,13 @@ export default async function HomePage() {
                 </p>
               </div>
               <div>
-                <p className="display tabular text-[30px] text-forest sm:text-[34px]">50,000+</p>
+                <p className="display tabular text-[30px] text-forest sm:text-[34px]">6,000+</p>
                 <p className="mt-1.5 font-mono text-[11px] tracking-[0.08em] text-sage uppercase">
                   Machines delivered
                 </p>
               </div>
               <div>
-                <p className="display tabular text-[30px] text-forest sm:text-[34px]">2,000+</p>
+                <p className="display tabular text-[30px] text-forest sm:text-[34px]">1,000+</p>
                 <p className="mt-1.5 font-mono text-[11px] tracking-[0.08em] text-sage uppercase">
                   Projects completed
                 </p>
@@ -394,14 +394,14 @@ export default async function HomePage() {
                 note: "Manufacturing in Noida since 1987",
               },
               {
-                value: 50000,
+                value: 6000,
                 suffix: "+",
                 animate: true,
                 label: "Machines delivered",
                 note: "Food processing & extrusion machinery",
               },
               {
-                value: 2000,
+                value: 1000,
                 suffix: "+",
                 animate: true,
                 label: "Projects completed",

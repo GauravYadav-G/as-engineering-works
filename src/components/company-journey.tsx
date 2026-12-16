@@ -52,8 +52,8 @@ const milestones: Milestone[] = [
     statNote: "Established in Noida",
   },
   {
-    id: "m-1996",
-    year: "1996",
+    id: "m-1993",
+    year: "1993",
     period: "Extrusion Revolution",
     badge: "Indigenous Technology",
     title: "Expansion into puff, ring & pasta extrusion",
@@ -73,8 +73,8 @@ const milestones: Milestone[] = [
     statNote: "Expanded to 4+ States",
   },
   {
-    id: "m-2004",
-    year: "2004",
+    id: "m-2007",
+    year: "2007",
     period: "Global Footprint",
     badge: "IEC Export Certification",
     title: "Awarded Import Export Code · Cross-border supply",
@@ -97,18 +97,18 @@ const milestones: Milestone[] = [
     id: "m-2012",
     year: "2012",
     period: "Turnkey Plants",
-    badge: "Sector 63 Expansion",
-    title: "Complete continuous lines & Sector 63 facility",
+    badge: "Continuous Line Engineering",
+    title: "Complete continuous lines & turnkey facility",
     subtitle: "Continuous Kurkure lines, soya chunk plants & 24ft seasoning drums",
     description:
-      "Transitioned from standalone units to complete turnkey plant solutions. Engineered continuous 80–100 kg/hr Kurkure production lines with authentic homemade textures, automatic Textured Soya Protein (TSP/bari) plants, and 24-foot slurry flavour coating drums. Expanded corporate and engineering operations to Plot No. G-195, Sector 63, Noida.",
+      "Transitioned from standalone units to complete turnkey plant solutions. Engineered continuous 80–100 kg/hr Kurkure production lines with authentic homemade textures, automatic Textured Soya Protein (TSP/bari) plants, and 24-foot slurry flavour coating drums at our Noida manufacturing facility.",
     highlights: [
       "Engineered 80–100 kg/hr continuous Kurkure & corn stick lines",
       "Developed 2.5–3 ton/day automatic Textured Soya Protein (TSP) plants",
-      "Expanded corporate & engineering unit at Plot G-195, Sector 63, Noida",
+      "Scaled turnkey fabrication & testing operations in Sector 8, Noida",
     ],
     tags: [
-      { label: "Plot G-195, Sector 63, Noida", icon: "pin" },
+      { label: "A-69, Sector 8, Noida", icon: "pin" },
       { label: "Kurkure Continuous Lines", icon: "factory" },
       { label: "Soya Nugget Plants", icon: "extrusion" },
     ],
@@ -140,21 +140,21 @@ const milestones: Milestone[] = [
     year: "2026+",
     period: "40 Years Legacy",
     badge: "Industry Landmark Scale",
-    title: "40 years of legacy · 50,000+ machines delivered",
-    subtitle: "Over 2,000 food processing plants commissioned worldwide",
+    title: "40 years of legacy · 6,000+ machines delivered",
+    subtitle: "Over 1,000 food processing plants commissioned worldwide",
     description:
-      "Reaching 40 years of engineering resilience. With 50,000+ machines delivered and 2,000+ commercial processing lines commissioned across India, Sri Lanka, and international markets, A.S. Engineering Works combines 40 years of foundational workshop experience with modern high-yield extrusion and seasoning technologies.",
+      "Reaching 40 years of engineering resilience. With 6,000+ machines delivered and 1,000+ commercial processing lines commissioned across India, Sri Lanka, and international markets, A.S. Engineering Works combines 40 years of foundational workshop experience with modern high-yield extrusion and seasoning technologies.",
     highlights: [
       "40 years of continuous food machinery manufacturing since 1987",
-      "50,000+ food processing and extrusion machines built and delivered",
-      "2,000+ complete commercial production plants and processing lines commissioned",
+      "6,000+ food processing and extrusion machines built and delivered",
+      "1,000+ complete commercial production plants and processing lines commissioned",
     ],
     tags: [
       { label: "40 Years of Legacy", icon: "shield" },
-      { label: "50,000+ Machines Delivered", icon: "factory" },
-      { label: "2,000+ Plants Commissioned", icon: "globe" },
+      { label: "6,000+ Machines Delivered", icon: "factory" },
+      { label: "1,000+ Plants Commissioned", icon: "globe" },
     ],
-    statNote: "50,000+ Machines · 2,000+ Projects",
+    statNote: "6,000+ Machines · 1,000+ Projects",
   },
 ];
 
@@ -208,8 +208,8 @@ export function CompanyJourney() {
                 40 years of engineering legacy.
               </h2>
               <p className="mt-4 text-[16px] leading-[1.8] text-white/70 sm:text-[17.5px]">
-                From a single mechanical workshop in Sector 8, Noida to over 50,000 machines and
-                2,000+ complete processing plants commissioned across India and global export corridors.
+                From a single mechanical workshop in Sector 8, Noida to over 6,000 machines and
+                1,000+ complete processing plants commissioned across India and global export corridors.
               </p>
             </div>
 
@@ -395,7 +395,7 @@ export function CompanyJourney() {
               <div className="grid grid-cols-1 gap-px rounded-xl overflow-hidden border border-white/10 bg-white/10 sm:grid-cols-3 lg:col-span-7">
                 <div className="bg-[#121619] p-6">
                   <p className="display tabular text-[34px] font-bold text-brasslight sm:text-[40px]">
-                    <CountUp value={42} suffix="+" />
+                    <CountUp value={40} suffix="" />
                   </p>
                   <p className="mt-1 text-[15px] font-semibold text-white">Years of legacy</p>
                   <p className="mt-1.5 font-mono text-[11.5px] text-white/50 uppercase">
@@ -405,7 +405,7 @@ export function CompanyJourney() {
 
                 <div className="bg-[#121619] p-6">
                   <p className="display tabular text-[34px] font-bold text-brasslight sm:text-[40px]">
-                    <CountUp value={50000} suffix="+" />
+                    <CountUp value={6000} suffix="+" />
                   </p>
                   <p className="mt-1 text-[15px] font-semibold text-white">Machines delivered</p>
                   <p className="mt-1.5 font-mono text-[11.5px] text-white/50 uppercase">
@@ -415,7 +415,7 @@ export function CompanyJourney() {
 
                 <div className="bg-[#121619] p-6">
                   <p className="display tabular text-[34px] font-bold text-brasslight sm:text-[40px]">
-                    <CountUp value={2000} suffix="+" />
+                    <CountUp value={1000} suffix="+" />
                   </p>
                   <p className="mt-1 text-[15px] font-semibold text-white">Projects completed</p>
                   <p className="mt-1.5 font-mono text-[11.5px] text-white/50 uppercase">

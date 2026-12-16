@@ -63,17 +63,6 @@ export default async function ContactPage() {
               </div>
             </div>
 
-            <div className="rounded-2xl border border-forest/[0.08] bg-white p-6">
-              <p className="eyebrow text-sage">{site.contact.corporateOffice.label}</p>
-              <p className="mt-2 text-[15.5px] leading-[1.7] text-sage">
-                {site.contact.corporateOffice.lines.map((line) => (
-                  <span key={line} className="block">
-                    {line}
-                  </span>
-                ))}
-              </p>
-            </div>
-
             <div className="grid gap-4 sm:grid-cols-2">
               <div className="rounded-2xl border border-forest/[0.08] bg-white p-6 transition hover:border-forest/25">
                 <IconPhone className="h-4 w-4 text-sage" />

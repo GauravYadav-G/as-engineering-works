@@ -2,9 +2,7 @@
 
 import { Reveal } from "@/components/reveal";
 import {
-  IconCheck,
   IconFactory,
-  IconShield,
   IconStar,
 } from "@/components/icons";
 
@@ -16,22 +14,10 @@ const leadershipHighlights = [
     detail: "Founded firm in 1987 in Noida",
   },
   {
-    icon: IconShield,
-    iconColor: "text-moss",
-    title: "Saifi Award Winner",
-    detail: "Excellence in food machinery",
-  },
-  {
     icon: IconFactory,
     iconColor: "text-sage",
-    title: "50,000+ Deliveries",
+    title: "6,000+ Deliveries",
     detail: "Across India & global markets",
-  },
-  {
-    icon: IconCheck,
-    iconColor: "text-moss",
-    title: "Export Pioneer",
-    detail: "IEC 0504026763 · Sri Lanka & Gulf",
   },
 ];
 

@@ -20,25 +20,20 @@ export const site = {
       label: "Address",
       lines: ["A-69, G.B. Nagar, Sector 8", "Noida 201301, Gautam Buddha Nagar", "Uttar Pradesh, India"],
     },
-    // Published as "Corporate Office" (contact page) and "Registered Address" (about page).
-    corporateOffice: {
-      label: "Corporate office",
-      lines: ["Plot No. G-195, Sector 63", "Noida 201307, Uttar Pradesh, India"],
-    },
     // WhatsApp deep link derived from the published mobile number.
     whatsapp: "https://wa.me/919871962407",
     mapUrl: "https://maps.google.com?q=28.59221000,77.32750000",
   },
   facts: [
     { label: "Established", value: "1987 (40 Years of Legacy)" },
-    { label: "Machines delivered", value: "50,000+ Units" },
-    { label: "Projects completed", value: "2,000+ Plants & Lines" },
+    { label: "Machines delivered", value: "6,000+ Units" },
+    { label: "Projects completed", value: "1,000+ Plants & Lines" },
     { label: "Nature of business", value: "Manufacturer & Exporter" },
     { label: "Additional business", value: "Factory / Retail / Wholesale" },
     { label: "Company CEO", value: "Akhtar Ali Khan" },
     { label: "Legal status", value: "Proprietorship" },
     { label: "Employees", value: "11 to 25 people" },
-    { label: "Annual turnover", value: "₹1.5 – 5 Cr" },
+    { label: "Annual turnover", value: "₹5 – 10 Cr" },
     { label: "GST registration", value: "01-07-2017" },
     { label: "GST number", value: "09AHNPK3689D1ZX" },
     { label: "IEC code", value: "0504026763" },

@@ -8,7 +8,6 @@ import { FounderSpotlight } from "@/components/founder-spotlight";
 import { CompanyJourney } from "@/components/company-journey";
 import {
   IconArrowRight,
-  IconArrowUpRight,
   IconCheck,
   IconGlobe,
   IconShield,
@@ -99,13 +98,13 @@ export default async function AboutPage() {
                 </p>
               </div>
               <div>
-                <p className="display tabular text-[30px] font-semibold text-forest sm:text-[34px]">50,000+</p>
+                <p className="display tabular text-[30px] font-semibold text-forest sm:text-[34px]">6,000+</p>
                 <p className="mt-1.5 font-mono text-[11px] tracking-[0.08em] text-sage uppercase">
                   Machines delivered
                 </p>
               </div>
               <div>
-                <p className="display tabular text-[30px] font-semibold text-forest sm:text-[34px]">2,000+</p>
+                <p className="display tabular text-[30px] font-semibold text-forest sm:text-[34px]">1,000+</p>
                 <p className="mt-1.5 font-mono text-[11px] tracking-[0.08em] text-sage uppercase">
                   Projects completed
                 </p>
@@ -263,27 +262,6 @@ export default async function AboutPage() {
                 {region}
               </span>
             ))}
-            <span className="inline-flex items-center gap-2 rounded-full border border-forest/12 bg-bone px-4 py-2.5 text-[14px] text-forest/85">
-              <IconGlobe className="h-4 w-4 text-sage" />
-              Export enquiries welcome
-            </span>
-          </div>
-
-          <div className="mt-12 flex flex-col items-start justify-between gap-6 rounded-2xl bg-[#0e1113] px-7 py-10 text-white md:flex-row md:items-center md:px-12">
-            <div>
-              <p className="eyebrow text-brasslight">Verification</p>
-              <h3 className="display mt-2.5 text-[clamp(1.6rem,2.8vw,2.2rem)]">
-                Trust-seal verified manufacturer
-              </h3>
-              <p className="mt-2.5 max-w-xl text-[15px] leading-relaxed text-white/65">
-                Our profile, GST and IEC details are published openly so buyers can verify before
-                ordering.
-              </p>
-            </div>
-            <Link href="/contact" className="btn btn-light shrink-0 px-6 py-3.5 text-[15px]">
-              Verify &amp; enquire
-              <IconArrowUpRight className="h-4 w-4" />
-            </Link>
           </div>
         </div>
       </section>
