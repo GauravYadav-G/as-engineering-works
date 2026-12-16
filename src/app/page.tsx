@@ -387,8 +387,8 @@ export default async function HomePage() {
           <div className="grid grid-cols-1 gap-px bg-white/[0.08] sm:grid-cols-3">
             {[
               {
-                value: 42,
-                suffix: "+",
+                value: 40,
+                suffix: "",
                 animate: true,
                 label: "Years of legacy",
                 note: "Manufacturing in Noida since 1987",
