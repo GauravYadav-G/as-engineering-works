@@ -336,6 +336,9 @@ export function SiteHeader({ categories }: { categories: NavCategory[] }) {
               <a href={site.contact.phoneHref} className="mt-2 block text-[22px] font-medium tracking-tight">
                 {site.contact.phone}
               </a>
+              <a href={site.contact.secondaryPhoneHref} className="mt-1 block text-[17px] font-medium text-white/75 tracking-tight">
+                {site.contact.secondaryPhone}
+              </a>
               <p className="mt-1 text-[14px] text-white/60">{site.contact.email}</p>
               <Link href="/contact" className="btn btn-light mt-6 w-full text-[15px]">
                 Request a quotation <IconArrowRight className="h-4 w-4" />

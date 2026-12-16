@@ -13,7 +13,7 @@ export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
   title: "Contact A.S. Engineering Works — Food Machinery Enquiries, Noida",
   description:
-    "Contact A.S. Engineering Works, A-69, Sector 8, Noida. Call +91 98719 62407 or email akhtar@asenggworks.com for quotations on food processing machinery.",
+    "Contact A.S. Engineering Works, A-69, Sector 8, Noida. Call +91 98719 62407 / +91 98116 06544 or email akhtar@asenggworks.com for quotations on food processing machinery.",
 };
 
 export default async function ContactPage() {
@@ -75,14 +75,24 @@ export default async function ContactPage() {
             </div>
 
             <div className="grid gap-4 sm:grid-cols-2">
-              <a
-                href={site.contact.phoneHref}
-                className="rounded-2xl border border-forest/[0.08] bg-white p-6 transition hover:border-forest/25"
-              >
+              <div className="rounded-2xl border border-forest/[0.08] bg-white p-6 transition hover:border-forest/25">
                 <IconPhone className="h-4 w-4 text-sage" />
                 <p className="eyebrow mt-4 text-sage">Call us</p>
-                <p className="mt-1.5 text-[16.5px] font-medium text-forest">{site.contact.phone}</p>
-              </a>
+                <div className="mt-1.5 space-y-1">
+                  <a
+                    href={site.contact.phoneHref}
+                    className="block text-[16.5px] font-medium text-forest transition hover:text-moss"
+                  >
+                    {site.contact.phone}
+                  </a>
+                  <a
+                    href={site.contact.secondaryPhoneHref}
+                    className="block text-[15.5px] font-medium text-forest/75 transition hover:text-moss"
+                  >
+                    {site.contact.secondaryPhone}
+                  </a>
+                </div>
+              </div>
               <a
                 href={site.contact.emailHref}
                 className="rounded-2xl border border-forest/[0.08] bg-white p-6 transition hover:border-forest/25"

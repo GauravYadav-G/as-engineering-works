@@ -11,6 +11,8 @@ export const site = {
     designation: "Managing Director",
     phone: "+91 98719 62407",
     phoneHref: "tel:+919871962407",
+    secondaryPhone: "+91 98116 06544",
+    secondaryPhoneHref: "tel:+919811606544",
     email: "akhtar@asenggworks.com",
     emailHref: "mailto:akhtar@asenggworks.com",
     // Main address and map pin as published on the original contact page.

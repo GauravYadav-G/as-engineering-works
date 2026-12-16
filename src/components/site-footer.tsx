@@ -110,6 +110,10 @@ export function SiteFooter({ categories }: { categories: FooterCategory[] }) {
               <IconPhone className="h-4 w-4 shrink-0 text-white/40" />
               {site.contact.phone}
             </a>
+            <a href={site.contact.secondaryPhoneHref} className="flex items-center gap-2.5 transition hover:text-white">
+              <IconPhone className="h-4 w-4 shrink-0 text-white/40" />
+              {site.contact.secondaryPhone}
+            </a>
             <a
               href={site.contact.emailHref}
               className="flex items-center gap-2.5 break-all transition hover:text-white"
