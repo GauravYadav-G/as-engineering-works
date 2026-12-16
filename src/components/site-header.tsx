@@ -239,12 +239,20 @@ export function SiteHeader({ categories }: { categories: NavCategory[] }) {
         </nav>
 
         <div className="flex shrink-0 items-center gap-4">
-          <a
-            href={site.contact.phoneHref}
-            className="hidden whitespace-nowrap font-mono text-[13px] font-medium text-forest/65 transition hover:text-forest xl:inline-block"
-          >
-            {site.contact.phone}
-          </a>
+          <div className="hidden flex-col items-end font-mono text-[12px] leading-[1.35] font-medium text-forest/65 xl:flex">
+            <a
+              href={site.contact.phoneHref}
+              className="whitespace-nowrap transition hover:text-forest"
+            >
+              {site.contact.phone}
+            </a>
+            <a
+              href={site.contact.secondaryPhoneHref}
+              className="whitespace-nowrap transition hover:text-forest"
+            >
+              {site.contact.secondaryPhone}
+            </a>
+          </div>
           <Link
             href="/contact"
             className="btn btn-dark hidden px-5 py-2.5 text-[14px] sm:inline-flex"
