@@ -121,6 +121,22 @@ export function SiteFooter({ categories }: { categories: FooterCategory[] }) {
               <IconMail className="h-4 w-4 shrink-0 text-white/40" />
               {site.contact.email}
             </a>
+            <a
+              href="https://www.youtube.com/@asenggworks"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-2.5 transition hover:text-white"
+            >
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                className="h-4 w-4 shrink-0 text-white/40"
+                fill="currentColor"
+              >
+                <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.3 31.3 0 0 0 0 12a31.3 31.3 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.3 31.3 0 0 0 24 12a31.3 31.3 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z" />
+              </svg>
+              YouTube (@asenggworks)
+            </a>
           </div>
           <Link href="/contact" className="btn btn-ghost-light mt-6 w-full justify-between px-5 py-3 text-[14px]">
             Send a requirement <IconArrowUpRight className="h-3.5 w-3.5" />
