@@ -13,7 +13,7 @@ export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
   title: "Contact A.S. Engineering Works — Food Machinery Enquiries, Noida",
   description:
-    "Contact A.S. Engineering Works, A-69, Sector 8, Noida. Call +91 98719 62407 / +91 98116 06544 or email akhtar@asenggworks.com for quotations on food processing machinery.",
+    "Contact A.S. Engineering Works, A-69, Sector 8, Noida. Call +91 98719 62407 / +91 98110 59544 or email akhtar@asenggworks.com for quotations on food processing machinery.",
 };
 
 export default async function ContactPage() {
