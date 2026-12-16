@@ -12,7 +12,7 @@ export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
   title: "Food Processing Machines, Catalog & Specifications",
   description:
-    "Browse food processing machines from A.S. Engineering Works — snack extruders, kurkure plants, pasta and vermicelli lines, soya nugget plants, dryers, roasters, seasoning systems and conveyors.",
+    "Browse food processing machines from A.S. Engineering Works — snack extruders, kurkure plants, pasta and vermicelli lines, soya nugget plants, dryers, roasters, seasoning systems, mixers, conveyors and specialty machines.",
 };
 
 type SearchParams = Record<string, string | string[] | undefined>;

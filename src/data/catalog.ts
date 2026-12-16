@@ -100,13 +100,22 @@ export const categories: CatalogCategory[] = [
     sortOrder: 6,
   },
   {
+    slug: "mixers-blenders",
+    name: "Mixers & Blenders",
+    kicker: "Mixing & Blending",
+    description:
+      "U-type batch mixers, vertical mixers, ribbon blenders and stainless steel food mixers for uniform meal, flour and ingredient preparation.",
+    image: "/images/products/ribbon-blender.webp",
+    sortOrder: 7,
+  },
+  {
     slug: "conveyors",
     name: "Conveyors & Product Handling",
     kicker: "Product Handling",
     description:
-      "Inclined belt conveyors and screw conveyors for transferring product and material between stages of a food processing line. Configuration is quoted by application.",
+      "Inclined belt conveyors, Z-type elevators, straight conveyors, cooling conveyors and screw conveyors for transferring product between stages of a processing line.",
     image: "/images/machines/belt-conveyor.jpg",
-    sortOrder: 7,
+    sortOrder: 8,
   },
   {
     slug: "snack-plants",
@@ -115,7 +124,16 @@ export const categories: CatalogCategory[] = [
     description:
       "Food processing plant configurations built from the listed mixing, extrusion, roasting, seasoning, drying and handling equipment. Final scope is specified in the quotation.",
     image: "/images/machines/processing-line.jpg",
-    sortOrder: 8,
+    sortOrder: 9,
+  },
+  {
+    slug: "other-machinery",
+    name: "Other & Specialty Machines",
+    kicker: "Specialty Equipment",
+    description:
+      "Specialised food, feed, cutting and industrial extruders including snack cutters, energy food extruders, pet food extruders, starch and supari processing machinery.",
+    image: "/images/products/pola-puff-cutter-machine.jpg",
+    sortOrder: 10,
   },
 ].map((category) => ({ ...category, image: categoryImages[category.slug] ?? category.image }));
 
@@ -570,7 +588,7 @@ const listedProducts: CatalogProduct[] = [
   product({
     slug: "pola-puff-cutter-machine",
     name: "Pola Puff Cutter Machine",
-    categorySlug: "pasta-vermicelli",
+    categorySlug: "other-machinery",
     price: 150000,
     unit: "Piece",
     moq: "1 Piece",
@@ -921,7 +939,7 @@ const listedProducts: CatalogProduct[] = [
   product({
     slug: "energy-food-extruder",
     name: "Energy Food Extruder",
-    categorySlug: "snack-plants",
+    categorySlug: "other-machinery",
     price: 840000,
     unit: "Piece",
     moq: "1 Piece",
@@ -952,7 +970,7 @@ const listedProducts: CatalogProduct[] = [
   product({
     slug: "corn-snacks-machine",
     name: "Corn Snacks Machine",
-    categorySlug: "snack-plants",
+    categorySlug: "snack-extruders",
     price: 280000,
     unit: "Piece",
     moq: "1 Piece",
@@ -1140,7 +1158,7 @@ const listedProducts: CatalogProduct[] = [
   product({
     slug: "food-mixing-machine",
     name: "Food Mixing Machine",
-    categorySlug: "seasoning-systems",
+    categorySlug: "mixers-blenders",
     price: 55000,
     unit: "Piece",
     moq: "1 Piece",

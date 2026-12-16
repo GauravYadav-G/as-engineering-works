@@ -178,8 +178,10 @@ export const categoryImages: Record<string, string> = {
   "soya-processing": g.soya,
   "dryers-roasters": g.dryer,
   "seasoning-systems": g.seasoning,
+  "mixers-blenders": "/images/products/ribbon-blender.webp",
   conveyors: g.conveyor,
   "snack-plants": g.line,
+  "other-machinery": "/images/products/pola-puff-cutter-machine.jpg",
 };
 
 export const solutionImages: Record<string, string> = {

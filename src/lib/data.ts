@@ -48,18 +48,28 @@ function logError(scope: string, error: unknown) {
   console.error(`[data:${scope}]`, error instanceof Error ? error.message : error);
 }
 
-function correctStoredProductSpelling(item: Product): Product {
+const canonicalCategoryBySlug = new Map(
+  seedProducts.map((item) => [item.slug, item.categorySlug]),
+);
+
+function normalizeStoredProduct(item: Product): Product {
+  const categorySlug = canonicalCategoryBySlug.get(item.slug) ?? item.categorySlug;
   switch (item.slug) {
     case "automatic-kurkure-machine":
-      return { ...item, description: item.description.replace(/\bkurkurey\b/gi, "Kurkure") };
+      return {
+        ...item,
+        categorySlug,
+        description: item.description.replace(/\bkurkurey\b/gi, "Kurkure"),
+      };
     case "pola-puff-cutter-machine":
       return {
         ...item,
+        categorySlug,
         shortDescription: item.shortDescription.replace("Bingo Mad Angle style", "Bingo! Mad Angles-style"),
         description: item.description.replace("Bingo Mad Angle Cutter", "Bingo! Mad Angles cutters"),
       };
     default:
-      return item;
+      return categorySlug === item.categorySlug ? item : { ...item, categorySlug };
   }
 }
 
@@ -69,7 +79,13 @@ export async function getCategories(): Promise<Category[]> {
       .select()
       .from(categoriesTable)
       .orderBy(asc(categoriesTable.sortOrder));
-    if (rows.length > 0) return rows;
+    if (rows.length > 0) {
+      const bySlug = new Map(rows.map((row) => [row.slug, row]));
+      return seedCategories.map((category, index) => ({
+        id: bySlug.get(category.slug)?.id ?? index + 1,
+        ...category,
+      }));
+    }
   } catch (error) {
     logError("categories", error);
   }
@@ -93,7 +109,7 @@ export async function getProducts(query: ProductQuery = {}): Promise<Product[]> 
     const result = await db.select().from(productsTable).orderBy(
       asc(productsTable.sortOrder),
     );
-    rows = result.length > 0 ? result.map(correctStoredProductSpelling) : fallbackProducts;
+    rows = result.length > 0 ? result.map(normalizeStoredProduct) : fallbackProducts;
     if (result.length > 0) {
       const storedSlugs = new Set(result.map(({ slug }) => slug));
       const lastId = result.reduce((max, item) => Math.max(max, item.id), 0);
@@ -151,7 +167,7 @@ export async function getProductBySlug(slug: string): Promise<Product | null> {
       .from(productsTable)
       .where(eq(productsTable.slug, slug))
       .limit(1);
-    if (row) return withLabelledProductImage(correctStoredProductSpelling(row));
+    if (row) return withLabelledProductImage(normalizeStoredProduct(row));
   } catch (error) {
     logError("product", error);
   }
