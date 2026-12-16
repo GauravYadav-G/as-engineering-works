@@ -30,7 +30,7 @@ export const site = {
     mapUrl: "https://maps.google.com?q=28.59221000,77.32750000",
   },
   facts: [
-    { label: "Established", value: "1987 (40+ Years of Legacy)" },
+    { label: "Established", value: "1987 (40 Years of Legacy)" },
     { label: "Machines delivered", value: "50,000+ Units" },
     { label: "Projects completed", value: "2,000+ Plants & Lines" },
     { label: "Nature of business", value: "Manufacturer & Exporter" },

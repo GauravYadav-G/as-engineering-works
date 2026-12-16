@@ -156,7 +156,7 @@ export default async function HomePage() {
               Built in Noida for food manufacturers since 1987.
             </h2>
             <p className="mt-6 max-w-[540px] text-[16.5px] leading-[1.85] text-sage">
-              For over four decades, we have manufactured and exported snack extruders, kurkure
+              For 40 years, we have manufactured and exported snack extruders, kurkure
               machines, pasta and vermicelli equipment, soya nugget plants, industrial dryers,
               roasters and flavouring systems — regarded for dependable design and efficiency.
             </p>
@@ -177,7 +177,7 @@ export default async function HomePage() {
 
             <div className="mt-12 grid max-w-[540px] grid-cols-3 border-t border-forest/[0.08] pt-7">
               <div>
-                <p className="display tabular text-[30px] text-forest sm:text-[34px]">40+</p>
+                <p className="display tabular text-[30px] text-forest sm:text-[34px]">40</p>
                 <p className="mt-1.5 font-mono text-[11px] tracking-[0.08em] text-sage uppercase">
                   Years of legacy
                 </p>

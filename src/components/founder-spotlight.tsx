@@ -12,7 +12,7 @@ const leadershipHighlights = [
   {
     icon: IconStar,
     iconColor: "text-moss",
-    title: "40+ Years Legacy",
+    title: "40 Years Legacy",
     detail: "Founded firm in 1987 in Noida",
   },
   {
@@ -97,7 +97,7 @@ export function FounderSpotlight() {
           <div className="mt-9 border-t border-forest/[0.08] pt-7">
             <p className="eyebrow text-moss">Built on trust · Driven by purpose</p>
             <p className="mt-3 text-[15.5px] leading-[1.8] text-forest/75">
-              For more than four decades, A.S. Engineering Works has been helping food
+              For 40 years, A.S. Engineering Works has been helping food
               manufacturers with reliable, high-performance machinery. Our commitment to quality,
               innovation, and customer satisfaction continues to drive everything we do.
             </p>

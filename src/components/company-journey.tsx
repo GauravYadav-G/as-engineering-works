@@ -138,19 +138,19 @@ const milestones: Milestone[] = [
   {
     id: "m-today",
     year: "2026+",
-    period: "40+ Years Legacy",
+    period: "40 Years Legacy",
     badge: "Industry Landmark Scale",
-    title: "40+ years of legacy · 50,000+ machines delivered",
+    title: "40 years of legacy · 50,000+ machines delivered",
     subtitle: "Over 2,000 food processing plants commissioned worldwide",
     description:
-      "Reaching over four decades of engineering resilience. With 50,000+ machines delivered and 2,000+ commercial processing lines commissioned across India, Sri Lanka, and international markets, A.S. Engineering Works combines 40+ years of foundational workshop experience with modern high-yield extrusion and seasoning technologies.",
+      "Reaching 40 years of engineering resilience. With 50,000+ machines delivered and 2,000+ commercial processing lines commissioned across India, Sri Lanka, and international markets, A.S. Engineering Works combines 40 years of foundational workshop experience with modern high-yield extrusion and seasoning technologies.",
     highlights: [
-      "40+ years of continuous food machinery manufacturing since 1987",
+      "40 years of continuous food machinery manufacturing since 1987",
       "50,000+ food processing and extrusion machines built and delivered",
       "2,000+ complete commercial production plants and processing lines commissioned",
     ],
     tags: [
-      { label: "40+ Years of Legacy", icon: "shield" },
+      { label: "40 Years of Legacy", icon: "shield" },
       { label: "50,000+ Machines Delivered", icon: "factory" },
       { label: "2,000+ Plants Commissioned", icon: "globe" },
     ],
@@ -205,7 +205,7 @@ export function CompanyJourney() {
                 id="journey-title"
                 className="display mt-3.5 text-[clamp(2.1rem,4vw,3.25rem)] text-white"
               >
-                40+ years of engineering legacy.
+                40 years of engineering legacy.
               </h2>
               <p className="mt-4 text-[16px] leading-[1.8] text-white/70 sm:text-[17.5px]">
                 From a single mechanical workshop in Sector 8, Noida to over 50,000 machines and
@@ -371,14 +371,14 @@ export function CompanyJourney() {
           })}
         </div>
 
-        {/* 40+ Years Bottom Scale Banner */}
+        {/* 40 Years Bottom Scale Banner */}
         <Reveal delay={120} className="mt-16">
           <div className="rounded-2xl border border-brasslight/30 bg-gradient-to-r from-[#14181c] via-[#1b2126] to-[#14181c] p-8 lg:p-12">
             <div className="grid gap-8 lg:grid-cols-12 lg:items-center">
               <div className="lg:col-span-5">
                 <span className="eyebrow text-brasslight">Four Decades of Track Record</span>
                 <h3 className="display mt-2 text-[26px] font-bold text-white sm:text-[32px]">
-                  Built for durability. Backed by 40+ years.
+                  Built for durability. Backed by 40 years.
                 </h3>
                 <p className="mt-3 text-[15px] leading-[1.8] text-white/70">
                   Whether configuring a single snack extruder or planning a full commercial factory,
