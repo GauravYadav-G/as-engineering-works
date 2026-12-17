@@ -149,7 +149,7 @@ export default async function HomePage() {
 
       {/* Introduction */}
       <section className="border-b border-forest/[0.06] bg-bone py-20 md:py-28">
-        <div className="wrap grid items-center gap-12 lg:grid-cols-[1fr_1.02fr] lg:gap-20">
+        <div className="wrap grid items-center gap-8 lg:grid-cols-[1fr_1.02fr] lg:gap-20">
           <Reveal>
             <p className="eyebrow text-sage">About A.S. Engineering Works</p>
             <h2 className="display mt-4 max-w-[560px] text-[clamp(2.2rem,3.8vw,3.3rem)] text-forest">
@@ -175,22 +175,22 @@ export default async function HomePage() {
               </Link>
             </div>
 
-            <div className="mt-12 grid max-w-[540px] grid-cols-3 border-t border-forest/[0.08] pt-7">
-              <div>
-                <p className="display tabular text-[30px] text-forest sm:text-[34px]">40</p>
-                <p className="mt-1.5 font-mono text-[11px] tracking-[0.08em] text-sage uppercase">
+            <div className="mt-9 grid max-w-[540px] grid-cols-3 divide-x divide-forest/[0.08] border-t border-forest/[0.08] pt-6 sm:mt-12 sm:pt-7">
+              <div className="pr-2 text-center sm:pr-6 sm:text-left">
+                <p className="display tabular text-[26px] text-forest sm:text-[34px]">40</p>
+                <p className="mx-auto mt-1.5 max-w-[10ch] font-mono text-[10.5px] leading-[1.45] tracking-[0.06em] text-sage uppercase sm:mx-0 sm:max-w-none sm:text-[11px] sm:tracking-[0.08em]">
                   Years of legacy
                 </p>
               </div>
-              <div>
-                <p className="display tabular text-[30px] text-forest sm:text-[34px]">6,000+</p>
-                <p className="mt-1.5 font-mono text-[11px] tracking-[0.08em] text-sage uppercase">
+              <div className="px-2 text-center sm:px-6 sm:text-left">
+                <p className="display tabular text-[26px] text-forest sm:text-[34px]">6,000+</p>
+                <p className="mx-auto mt-1.5 max-w-[10ch] font-mono text-[10.5px] leading-[1.45] tracking-[0.06em] text-sage uppercase sm:mx-0 sm:max-w-none sm:text-[11px] sm:tracking-[0.08em]">
                   Machines delivered
                 </p>
               </div>
-              <div>
-                <p className="display tabular text-[30px] text-forest sm:text-[34px]">1,000+</p>
-                <p className="mt-1.5 font-mono text-[11px] tracking-[0.08em] text-sage uppercase">
+              <div className="pl-2 text-center sm:pl-6 sm:text-left">
+                <p className="display tabular text-[26px] text-forest sm:text-[34px]">1,000+</p>
+                <p className="mx-auto mt-1.5 max-w-[10ch] font-mono text-[10.5px] leading-[1.45] tracking-[0.06em] text-sage uppercase sm:mx-0 sm:max-w-none sm:text-[11px] sm:tracking-[0.08em]">
                   Projects completed
                 </p>
               </div>

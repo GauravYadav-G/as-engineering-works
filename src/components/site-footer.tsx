@@ -187,7 +187,7 @@ export function SiteFooter({ categories }: { categories: FooterCategory[] }) {
       <div className="border-t border-white/[0.08] pb-16 lg:pb-0">
         <div className="wrap flex flex-col items-start justify-between gap-3 py-6 text-[12.5px] text-white/45 sm:flex-row sm:items-center">
           <p className="leading-relaxed">
-            © {new Date().getFullYear()} {site.name}. All rights reserved.
+            © 2025 {site.name}. All rights reserved.
           </p>
           <p className="leading-relaxed">
             Designed and developed by{" "}
