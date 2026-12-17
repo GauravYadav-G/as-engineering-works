@@ -21,16 +21,22 @@ import {
 import { solutions } from "@/data/solutions";
 import { getCatalogSummary, getClients, getTestimonials } from "@/lib/data";
 import { faqs } from "@/lib/faqs";
+import { createPageMetadata } from "@/lib/metadata";
 import { site } from "@/lib/site";
 
 export const dynamic = "force-dynamic";
 
-export const metadata: Metadata = {
-  title: {
-    absolute: "A.S. Engineering Works — Food Processing Machinery Manufacturer, Noida",
-  },
+export const metadata: Metadata = createPageMetadata({
+  title: "A.S. Engineering Works — Food Processing Machinery Manufacturer, Noida",
+  ogTitle: "A.S. Engineering Works — Food Processing Machinery Since 1987",
   description: site.description,
-};
+  ogDescription:
+    "40 years of manufacturing snack extruders, kurkure plants, pasta & soya lines, dryers, roasters, mixers and complete snack factories in Noida.",
+  path: "/",
+  image: "/images/hero-line.jpg",
+  imageAlt: "A.S. Engineering Works industrial food processing production line",
+  absoluteTitle: true,
+});
 
 const lineHighlights = [
   {

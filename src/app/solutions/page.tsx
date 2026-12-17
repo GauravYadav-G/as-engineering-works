@@ -5,12 +5,19 @@ import { IconArrowRight, IconArrowUpRight, IconCheck } from "@/components/icons"
 import { BreadcrumbStrip } from "@/components/page-hero";
 import { Reveal } from "@/components/reveal";
 import { solutions } from "@/data/solutions";
+import { createPageMetadata } from "@/lib/metadata";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createPageMetadata({
   title: "Snack Food Processing Solutions by Product",
+  ogTitle: "Processing Solutions by Snack Product | A.S. Engineering Works",
   description:
-    "Explore A.S. Engineering Works snack processing solutions by finished product: corn puffs, kurkure, soya nuggets, pasta, vermicelli, millet snacks, seasoning and roasting.",
-};
+    "Explore A.S. Engineering Works snack processing solutions by finished product: corn puffs, kurkure, soya nuggets, pasta, vermicelli, puff rings, millet snacks, seasoning and roasting.",
+  ogDescription:
+    "Start with the finished snack: corn puffs, kurkure, soya nuggets, pasta, vermicelli, puff rings, millet snacks, namkeen coating and roasted grains.",
+  path: "/solutions",
+  image: "/images/hero-line.jpg",
+  imageAlt: "Complete snack food processing lines by product",
+});
 
 export default function SolutionsPage() {
   return (

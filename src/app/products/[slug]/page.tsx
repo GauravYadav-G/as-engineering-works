@@ -10,6 +10,7 @@ import { InquiryForm } from "@/components/inquiry-form";
 import { ProductCard } from "@/components/product-card";
 import { IconArrowUpRight, IconCheck, IconDoc, IconPhone } from "@/components/icons";
 import { getCategories, getProductBySlug, getProducts } from "@/lib/data";
+import { createPageMetadata } from "@/lib/metadata";
 import { site } from "@/lib/site";
 
 export const dynamic = "force-dynamic";
@@ -26,15 +27,19 @@ export async function generateMetadata({
     return { title: "Machine not found" };
   }
 
-  return {
+  const ogDescription = product.capacity
+    ? `${product.shortDescription} Capacity: ${product.capacity}.`
+    : product.shortDescription;
+
+  return createPageMetadata({
     title: `${product.name} — Technical Specifications & Quotation`,
+    ogTitle: `${product.name} | A.S. Engineering Works, Noida`,
     description: product.shortDescription,
-    openGraph: {
-      title: product.name,
-      description: product.shortDescription,
-      images: [{ url: product.image, alt: product.name }],
-    },
-  };
+    ogDescription,
+    path: `/products/${product.slug}`,
+    image: product.image,
+    imageAlt: product.name,
+  });
 }
 
 export default async function ProductPage({ params }: { params: Promise<{ slug: string }> }) {

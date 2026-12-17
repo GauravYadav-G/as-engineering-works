@@ -26,7 +26,7 @@ const plexMono = IBM_Plex_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: "A.S. Engineering Works — Snack Food Processing Machinery, Noida",
+    default: "A.S. Engineering Works — Snack & Food Processing Machinery Since 1987",
     template: "%s | A.S. Engineering Works, Noida",
   },
   description: site.description,
@@ -35,20 +35,36 @@ export const metadata: Metadata = {
     "snack extruder manufacturer",
     "kurkure making machine",
     "corn puff making machine",
-    "pasta making machine",
+    "pasta and vermicelli machine",
     "soya nugget plant",
-    "industrial dryer",
+    "industrial dryer and roaster",
     "flavour coating system",
+    "mixers and ribbon blenders",
     "Noida food machinery exporter",
   ],
   openGraph: {
-    title: "A.S. Engineering Works — Food Processing Machinery since 1987",
-    description: site.description,
+    title: "A.S. Engineering Works — Food Processing Machinery Since 1987",
+    description:
+      "40 years of engineering snack extruders, kurkure lines, pasta & soya plants, dryers, mixers and turnkey processing lines in Noida. 6,000+ machines delivered.",
     url: site.url,
     siteName: site.name,
-    images: [{ url: "/images/hero-line.jpg", width: 1672, height: 941, alt: site.name }],
+    images: [
+      {
+        url: "/images/hero-line.jpg",
+        width: 1672,
+        height: 941,
+        alt: "A.S. Engineering Works — Snack & Food Processing Machinery, Noida",
+      },
+    ],
     locale: "en_IN",
     type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "A.S. Engineering Works — Food Processing Machinery Since 1987",
+    description:
+      "40 years of manufacturing snack extruders, kurkure lines, pasta & soya plants, dryers, mixers and turnkey lines in Noida.",
+    images: ["/images/hero-line.jpg"],
   },
   icons: {
     icon: "/images/real/as-logo.png",

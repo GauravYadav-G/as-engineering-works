@@ -9,6 +9,7 @@ import { ProductCard } from "@/components/product-card";
 import { Reveal } from "@/components/reveal";
 import { getSolution, solutions } from "@/data/solutions";
 import { getCategories, getProducts } from "@/lib/data";
+import { createPageMetadata } from "@/lib/metadata";
 import { site } from "@/lib/site";
 
 export const dynamic = "force-dynamic";
@@ -20,15 +21,15 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const solution = getSolution((await params).slug);
   if (!solution) return { title: "Processing solution not found" };
-  return {
+  return createPageMetadata({
     title: `${solution.name} Processing Solution`,
+    ogTitle: `${solution.name} Processing Line | A.S. Engineering Works`,
     description: solution.intro,
-    openGraph: {
-      title: `${solution.name} | A.S. Engineering Works`,
-      description: solution.intro,
-      images: [{ url: solution.image }],
-    },
-  };
+    ogDescription: solution.tagline ? `${solution.tagline} ${solution.intro}` : solution.intro,
+    path: `/solutions/${solution.slug}`,
+    image: solution.image,
+    imageAlt: `${solution.name} processing machinery line`,
+  });
 }
 
 export default async function SolutionDetailPage({

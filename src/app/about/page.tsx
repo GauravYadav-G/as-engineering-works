@@ -13,15 +13,22 @@ import {
   IconShield,
 } from "@/components/icons";
 import { getClients } from "@/lib/data";
+import { createPageMetadata } from "@/lib/metadata";
 import { site } from "@/lib/site";
 
 export const dynamic = "force-dynamic";
 
-export const metadata: Metadata = {
-  title: "About A.S. Engineering Works — Food Machinery Manufacturer Since 1987",
+export const metadata: Metadata = createPageMetadata({
+  title: "About A.S. Engineering Works — 40 Years of Food Machinery Since 1987",
+  ogTitle: "About Us — 40 Years in Noida Since 1987 | A.S. Engineering Works",
   description:
-    "Established in 1987 in Noida, A.S. Engineering Works manufactures and exports food extrusion machines, food processing plants and industrial dryers under the leadership of Founder & Director Mr. Akhtar Ali and CEO Mr. Imran Ali.",
-};
+    "Established in 1987 in Noida, A.S. Engineering Works manufactures and exports food extrusion machines, processing plants and industrial dryers under Founder & Director Mr. Akhtar Ali and CEO Mr. Imran Ali.",
+  ogDescription:
+    "Founded in 1987 by Mr. Akhtar Ali and led with CEO Mr. Imran Ali. 40 years of legacy, 6,000+ machines delivered and 1,000+ processing lines commissioned worldwide.",
+  path: "/about",
+  image: "/images/pages-hero/Gemini_Generated_Image_sarb00sarb00sarb.webp",
+  imageAlt: "About A.S. Engineering Works — Built in Noida since 1987",
+});
 
 export default async function AboutPage() {
   const clients = await getClients();

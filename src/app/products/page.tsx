@@ -6,14 +6,21 @@ import { ProductCard } from "@/components/product-card";
 import { Reveal } from "@/components/reveal";
 import { IconArrowUpRight, IconSearch } from "@/components/icons";
 import { getCategories, getProducts } from "@/lib/data";
+import { createPageMetadata } from "@/lib/metadata";
 
 export const dynamic = "force-dynamic";
 
-export const metadata: Metadata = {
-  title: "Food Processing Machines, Catalog & Specifications",
+export const metadata: Metadata = createPageMetadata({
+  title: "Food Processing Machines, Catalogue & Specifications",
+  ogTitle: "Machine Catalogue — 55+ Food Processing Machines | A.S. Engineering Works",
   description:
-    "Browse food processing machines from A.S. Engineering Works — snack extruders, kurkure plants, pasta and vermicelli lines, soya nugget plants, dryers, roasters, seasoning systems, mixers, conveyors and specialty machines.",
-};
+    "Browse 55 food processing machines across 10 categories: snack extruders, kurkure plants, pasta & vermicelli lines, soya nugget plants, dryers, roasters, seasoning systems, mixers, conveyors and specialty machines.",
+  ogDescription:
+    "Explore 55 machines across 10 categories — snack extruders, kurkure plants, pasta & soya lines, dryers, roasters, mixers, conveyors and turnkey systems.",
+  path: "/products",
+  image: "/images/pages-hero/Gemini_Generated_Image_l7ffr3l7ffr3l7ff.webp",
+  imageAlt: "A.S. Engineering Works food processing machine catalogue",
+});
 
 type SearchParams = Record<string, string | string[] | undefined>;
 

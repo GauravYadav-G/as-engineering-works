@@ -7,15 +7,22 @@ import { SectionHeading } from "@/components/section-heading";
 import { IconArrowUpRight, IconGlobe } from "@/components/icons";
 import { getClientLogo } from "@/components/client-logo";
 import { getClients, getTestimonials } from "@/lib/data";
+import { createPageMetadata } from "@/lib/metadata";
 import { site } from "@/lib/site";
 
 export const dynamic = "force-dynamic";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createPageMetadata({
   title: "Clients & Buyer Reviews",
+  ogTitle: "Clients & Buyer Reviews | A.S. Engineering Works, Noida",
   description:
     "Food businesses in Delhi NCR, Kanpur, Odisha and Sri Lanka work with A.S. Engineering Works. See the published client list and buyer feedback.",
-};
+  ogDescription:
+    "Trusted by snack manufacturers across Delhi NCR, Kanpur, Odisha, Sri Lanka and Gulf markets. Explore our client directory and verified buyer reviews.",
+  path: "/clients",
+  image: "/images/pages-hero/Gemini_Generated_Image_m1jeo3m1jeo3m1je.webp",
+  imageAlt: "A.S. Engineering Works clients across India and export markets",
+});
 
 export default async function ClientsPage() {
   const [testimonials, clients] = await Promise.all([getTestimonials(), getClients()]);

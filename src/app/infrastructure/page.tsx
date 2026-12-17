@@ -5,13 +5,20 @@ import { FacilityProductGallery } from "@/components/facility-product-gallery";
 import { PageHero } from "@/components/page-hero";
 import { SectionHeading } from "@/components/section-heading";
 import { IconArrowUpRight, IconCheck } from "@/components/icons";
+import { createPageMetadata } from "@/lib/metadata";
 import { site } from "@/lib/site";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createPageMetadata({
   title: "Infrastructure & Manufacturing Facilities",
+  ogTitle: "Noida Manufacturing Facility & R&D | A.S. Engineering Works",
   description:
     "Manufacturing facility, research and development and quality testing at A.S. Engineering Works, Noida — manufacturer of food processing machines since 1987.",
-};
+  ogDescription:
+    "Inside our Sector 8, Noida manufacturing unit: precision fabrication, R&D and strict quality inspection for reliable 24/7 food processing lines.",
+  path: "/infrastructure",
+  image: "/images/pages-hero/Gemini_Generated_Image_t2rw6dt2rw6dt2rw.webp",
+  imageAlt: "A.S. Engineering Works manufacturing facility in Sector 8, Noida",
+});
 
 export default function InfrastructurePage() {
   return (

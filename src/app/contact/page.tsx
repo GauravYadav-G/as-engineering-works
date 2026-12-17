@@ -6,15 +6,22 @@ import { InquiryForm } from "@/components/inquiry-form";
 import { IconArrowUpRight, IconCheck, IconMail, IconMapPin, IconPhone } from "@/components/icons";
 import { getProducts } from "@/lib/data";
 import { faqs } from "@/lib/faqs";
+import { createPageMetadata } from "@/lib/metadata";
 import { site } from "@/lib/site";
 
 export const dynamic = "force-dynamic";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createPageMetadata({
   title: "Contact A.S. Engineering Works — Food Machinery Enquiries, Noida",
+  ogTitle: "Contact & Machinery Quotations | A.S. Engineering Works",
   description:
     "Contact A.S. Engineering Works, A-69, Sector 8, Noida. Call +91 98719 62407 / +91 98110 59544 or email akhtar@asenggworks.com for quotations on food processing machinery.",
-};
+  ogDescription:
+    "Visit A-69, Sector 8, Noida or call +91 98719 62407 / +91 98110 59544 for machine specifications, plant layouts and custom machinery quotations.",
+  path: "/contact",
+  image: "/images/pages-hero/Gemini_Generated_Image_nhg6psnhg6psnhg6.webp",
+  imageAlt: "Contact A.S. Engineering Works in Sector 8, Noida",
+});
 
 export default async function ContactPage() {
   const products = await getProducts();
